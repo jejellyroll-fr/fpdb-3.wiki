@@ -1,4 +1,4 @@
-Welcome to the fpdb-3 wiki!
+Compatibility
 
 | Site       | Holdem    | Omaha     | O8        | 5CS  | 7CS  | 7CS H/L  | Razz | 5CD  | 27SD | 27TD | A5TD | Badugi |
 |------------|-----------|-----------|-----------|------|------|----------|------|------|------|------|------|--------|
