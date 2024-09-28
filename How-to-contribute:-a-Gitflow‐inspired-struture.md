@@ -1,32 +1,37 @@
-a Gitflow-inspired struture, for better collaboration
+# a Gitflow-inspired struture, for better collaboration
 
-Main branch (main) :
+## Main branch:
 
-Contains only stable, production-ready code
-Used for releases
+- Name: `main`
+- Contains only stable, production-ready code
+- Used for releases
 
-Development branch (dev) :
+## Development branch:
 
-Main branch for ongoing development
-All other branches derive from it and are merged with it
+- Name: `development`
+- Main branch for ongoing development
+- All other branches derive from it and are merged with it
 
-Feature branches :
+## Feature branches:
 
-Created from the dev branch
-Named feature/feature-name
-Merged into dev once completed
+- name: `feature/xxxx`
+- Created from the development branch
+- Merged into development once completed
 
-Hotfix/ branches:
+## Hotfix branches:
 
-Created from main to quickly fix critical production bugs
-Merged into main and dev
+- name: `hotfix/xxxx`
+- Created from main to quickly fix critical production bugs
+- Merged into main and development
 
-Bugfix/ branches:
+## Bugfix branches:
 
-Created from dev to fix non-critical bugs
-Merged into dev
+- name: `bugfix/xxxx`
+- Created from development to fix non-critical bugs
+- Merged into development
 
-Release branches (release/) :
+## Release branches:
 
-Created from dev when a version is ready for release
-Enables final tests and adjustments to be made before merging into main
+- name: `release/xxxx`
+- Created from development when a version is ready for release
+- Enables final tests and adjustments to be made before merging into main
