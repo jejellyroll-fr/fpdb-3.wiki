@@ -1,4 +1,3 @@
-```markdown
 ### How to Set Up and Use the HUD with fpdb-3
 
 #### Overview
