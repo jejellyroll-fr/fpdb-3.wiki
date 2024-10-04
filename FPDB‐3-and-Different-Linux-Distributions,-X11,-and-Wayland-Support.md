@@ -1,0 +1,135 @@
+# FPDB-3 and Different Linux Distributions, X11, and Wayland Support
+
+## Introduction
+
+Linux distributions use two main display protocols: **X11** (also known as **Xorg**) and **Wayland**. In certain cases, like with **FPDB** (Free Poker Database), only **X11** is supported. If your Linux distribution uses **Wayland** as the default protocol, you must switch to **X11** to ensure FPDB functions correctly.
+
+This wiki explains how to identify whether your distribution uses **X11** or **Wayland** by default, and how to modify the configuration to switch from **Wayland** to **X11** permanently if necessary.
+
+---
+
+## Table of Linux Distributions and Display Protocols
+
+| Distribution            | Default Protocol      | Compositor / Window Manager          | How to Switch from Wayland to X11      |
+|-------------------------|-----------------------|--------------------------------------|----------------------------------------|
+| **Ubuntu**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
+| **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
+| **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |
+| **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |
+| **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
+| **Manjaro**             | Wayland               | KDE, GNOME                           | Edit GDM3 or SDDM config file (see below) |
+| **Linux Mint**          | X11                   | Cinnamon, MATE, XFCE                 | No changes needed (X11 by default)     |
+| **OpenSUSE**            | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |
+| **Elementary OS**       | X11                   | Pantheon                             | No changes needed (X11 by default)     |
+| **Zorin OS**            | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
+
+---
+
+## How to Switch from Wayland to X11
+
+### 1. GNOME
+
+GNOME uses **Wayland** as the default display protocol on many distributions. To force the use of **X11**, you can edit the **GDM3** configuration file.
+
+#### Steps for GNOME:
+1. Open a terminal and edit the configuration file **/etc/gdm3/custom.conf** with superuser privileges:
+
+   ```bash
+   sudo nano /etc/gdm3/custom.conf
+   ```
+
+2. Find the following line:
+
+   ```bash
+   #WaylandEnable=false
+   ```
+
+3. Uncomment the line (remove the `#` at the beginning):
+
+   ```bash
+   WaylandEnable=false
+   ```
+
+4. Save the file and exit the editor (`Ctrl + O` to save, `Ctrl + X` to exit).
+
+5. Restart **GDM** to apply the changes:
+
+   ```bash
+   sudo systemctl restart gdm3
+   ```
+
+After this, GNOME will default to **X11** at every startup.
+
+### 2. KDE Plasma
+
+In **KDE Plasma**, **Wayland** is also becoming more common as the default protocol. To force **X11**, you can modify the configuration of **SDDM**, KDE’s display manager.
+
+#### Steps for KDE Plasma:
+1. Open a terminal and edit the **/etc/sddm.conf** file (or create it if it doesn’t exist):
+
+   ```bash
+   sudo nano /etc/sddm.conf
+   ```
+
+2. Add the following lines under the `[General]` section to force **X11** as the default session:
+
+   ```ini
+   [General]
+   Session=plasma.desktop
+   ```
+
+3. Then, under the `[X11]` section, ensure **X11** is enabled:
+
+   ```ini
+   [X11]
+   Enable=true
+   ```
+
+4. Save the file and exit the editor (`Ctrl + O` to save, `Ctrl + X` to exit).
+
+5. Restart **SDDM** to apply the changes:
+
+   ```bash
+   sudo systemctl restart sddm
+   ```
+
+Now, **KDE Plasma** will start with **X11** by default.
+
+### 3. Unity (Ubuntu)
+
+In some versions of Ubuntu that use **Unity**, **Wayland** may be the default protocol. To permanently switch to **X11**, you can edit the **GDM3** configuration file.
+
+#### Steps for Unity:
+1. Open a terminal and edit the **/etc/gdm3/custom.conf** file:
+
+   ```bash
+   sudo nano /etc/gdm3/custom.conf
+   ```
+
+2. Uncomment the following line to disable **Wayland**:
+
+   ```bash
+   WaylandEnable=false
+   ```
+
+3. Save and exit (`Ctrl + O` to save, `Ctrl + X` to exit).
+
+4. Restart **GDM3** to apply the changes:
+
+   ```bash
+   sudo systemctl restart gdm3
+   ```
+
+### 4. Other Desktops (Pantheon, Cinnamon, XFCE)
+
+For desktop environments like **Pantheon**, **Cinnamon**, or **XFCE**, **X11** is typically the default protocol. No changes are needed because these environments either do not support **Wayland** or use it rarely.
+
+### 5. Sway (Wayland Only)
+
+**Sway** is a compositor built exclusively for **Wayland**. If you are using **Sway**, switching to **X11** is not possible. You would need to use another window manager, like **GNOME** or **KDE**, to run **X11**.
+
+---
+
+## Conclusion
+
+To use **FPDB** with modern Linux distributions, it’s crucial to switch to **X11** if **Wayland** is the default display protocol. By editing the configuration files of **GDM3** (for GNOME and Unity) or **SDDM** (for KDE Plasma), you can make this switch permanent, ensuring compatibility with applications that require **X11**.
