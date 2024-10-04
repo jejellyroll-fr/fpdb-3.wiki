@@ -24,6 +24,22 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 
 ---
 
+Voici les deux tableaux en Markdown avec les statuts que vous avez demandés :
+
+### Default Protocol
+
+| Default Protocol | Status       |
+|------------------|--------------|
+| Wayland          | ❌ Croix rouge |
+| X11              | ✔️ Chevron vert |
+
+###  Compositor / Window Manager
+
+| Compositor / Window Manager | Status         |
+|-----------------------------|----------------|
+| KDE                         | ✔️ Chevron vert |
+| Gnome                       | ~ Tilde orange |
+
 ## How to Switch from Wayland to X11
 
 ### 1. GNOME
