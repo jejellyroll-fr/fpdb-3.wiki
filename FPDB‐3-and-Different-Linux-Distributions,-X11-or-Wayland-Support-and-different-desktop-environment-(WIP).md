@@ -22,16 +22,16 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 | Elementary OS   | X11               | Pantheon                         | No changes needed (X11 by default)                     |                                       |
 | Zorin OS        | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE, LXQt                      |
 | Solus           | X11               | Budgie, GNOME, MATE              | No changes needed (X11 by default)                     | KDE, XFCE                            |
-| Void Linux      | X11               | LXQt, XFCE, MATE, Cinnamon       | No changes needed (X11 by default)                     | KDE, GNOME                           |
+| Void Linux      | X11               | LXQt, XFCE, MATE, Cinnamon       | No changes needed (X11 by default)                     | KDE                           |
 | Gentoo          | Wayland           | GNOME, KDE                       | Edit GDM3 or SDDM config file (see below)              | KDE, XFCE, LXQt                      |
 | Slackware       | X11               | KDE, XFCE                        | No changes needed (X11 by default)                     | KDE, XFCE, LXQt                      |
 | MX Linux        | X11               | XFCE, Fluxbox                    | No changes needed (X11 by default)                     | KDE, GNOME, LXQt                     |
 | Garuda Linux    | Wayland           | KDE, GNOME                       | Edit GDM3 or SDDM config file (see below)              | XFCE, LXQt                           |
-| Deepin          | X11               | Deepin                           | No changes needed (X11 by default)                     | KDE, GNOME                           |
+| Deepin          | X11               | Deepin                           | No changes needed (X11 by default)                     | KDE                           |
 | Kali Linux      | X11               | GNOME, XFCE                      | No changes needed (X11 by default)                     | KDE, LXQt                            |
 | CentOS Stream   | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE                            |
 | Red Hat Linux   | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE                            |
-| Parrot OS       | X11               | MATE, KDE, XFCE                  | No changes needed (X11 by default)                     | KDE, GNOME                           |
+| Parrot OS       | X11               | MATE, KDE, XFCE                  | No changes needed (X11 by default)                     | KDE,                            |
 
 
 ### Default Protocol
