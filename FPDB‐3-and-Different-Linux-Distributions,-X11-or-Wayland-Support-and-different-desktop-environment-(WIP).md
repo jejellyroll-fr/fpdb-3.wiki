@@ -12,7 +12,7 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 | Distribution            | Default Protocol      | Compositor / Window Manager          | How to Switch from Wayland to X11      |Switch to Compositor / Window Manager|
 |-------------------------|-----------------------|--------------------------------------|----------------------------------------|----------| 
 | **Ubuntu**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt|
-| **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |        |
+| **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt        |
 | **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |    |
 | **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |     |
 | **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |    |
