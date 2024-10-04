@@ -37,6 +37,10 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 |-----------------------------|----------------|
 | KDE                         | ✔️  |
 | Gnome                       | ~ Bugs |
+| Buggie                       | ~ Bugs |
+| XFCE                         | ✔️  |
+| LXQt                        | ✔️  |
+| Cinnamon          | ❌  |
 
 ## How to Switch from Wayland to X11
 
