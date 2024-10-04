@@ -13,14 +13,14 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 |-------------------------|-----------------------|--------------------------------------|----------------------------------------|----------| 
 | **Ubuntu**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt|
 | **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt        |
-| **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |    |
-| **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |     |
-| **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |    |
-| **Manjaro**             | Wayland               | KDE, GNOME                           | Edit GDM3 or SDDM config file (see below) |    |
-| **Linux Mint**          | X11                   | Cinnamon, MATE, XFCE                 | No changes needed (X11 by default)     |     |
-| **OpenSUSE**            | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |    |
+| **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |KDE, XFCE, LXQt    |
+| **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) | KDE, XFCE, LXQt    |
+| **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt    |
+| **Manjaro**             | Wayland               | KDE, GNOME                           | Edit GDM3 or SDDM config file (see below) | KDE, XFCE, LXQt   |
+| **Linux Mint**          | X11                   | Cinnamon, MATE, XFCE                 | No changes needed (X11 by default)     | KDE, XFCE, LXQt    |
+| **OpenSUSE**            | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |KDE, XFCE, LXQt    |
 | **Elementary OS**       | X11                   | Pantheon                             | No changes needed (X11 by default)     |     |
-| **Zorin OS**            | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |    |
+| **Zorin OS**            | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt    |
 
 ---
 
