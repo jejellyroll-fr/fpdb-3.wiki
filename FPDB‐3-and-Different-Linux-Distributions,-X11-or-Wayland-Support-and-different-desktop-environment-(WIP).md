@@ -43,14 +43,26 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 
 ###  Compositor / Window Manager
 
-| Compositor / Window Manager | Status         |
-|-----------------------------|----------------|
-| KDE                         | ✔️  |
-| Gnome                       | ~ Bugs |
-| Buggie                       | ~ Bugs |
-| XFCE                         | ✔️  |
-| LXQt                        | ✔️  |
-| Cinnamon          | ❌  |
+| Compositor / Window Manager | Status        |
+|-----------------------------|---------------|
+| KDE                         | ✔️            |
+| GNOME                       | ~ Bugs        |
+| Budgie                      | ~ Bugs        |
+| XFCE                        | ✔️            |
+| LXQt                        | ✔️            |
+| Cinnamon                    | ❌            |
+| MATE                        |             |
+| Pantheon                    |  |
+| Openbox                     |             |
+| i3 (Tiling WM)              |             |
+| Awesome WM                  |             |
+| Enlightenment               |  |
+| Sway (Wayland-based WM)      |             |
+| Fluxbox                     |             |
+| Deepin                      |         |
+| IceWM                       |            |
+| JWM (Joe’s Window Manager)   |             |
+
 
 ## How to Switch from Wayland to X11
 
