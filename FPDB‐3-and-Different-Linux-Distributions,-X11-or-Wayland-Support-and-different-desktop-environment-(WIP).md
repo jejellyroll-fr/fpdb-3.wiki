@@ -30,15 +30,15 @@ Voici les deux tableaux en Markdown avec les statuts que vous avez demandés :
 
 | Default Protocol | Status       |
 |------------------|--------------|
-| Wayland          | ❌ Croix rouge |
-| X11              | ✔️ Chevron vert |
+| Wayland          | ❌  |
+| X11              | ✔️  |
 
 ###  Compositor / Window Manager
 
 | Compositor / Window Manager | Status         |
 |-----------------------------|----------------|
-| KDE                         | ✔️ Chevron vert |
-| Gnome                       | ~ Tilde orange |
+| KDE                         | ✔️  |
+| Gnome                       | ~ Bugs |
 
 ## How to Switch from Wayland to X11
 
