@@ -137,9 +137,9 @@ In some versions of Ubuntu that use **Unity**, **Wayland** may be the default pr
    sudo systemctl restart gdm3
    ```
 
-### 4. Other Desktops (Pantheon, Cinnamon, XFCE)
+### 4. Other Desktops (Pantheon, XFCE)
 
-For desktop environments like **Pantheon**, **Cinnamon**, or **XFCE**, **X11** is typically the default protocol. No changes are needed because these environments either do not support **Wayland** or use it rarely.
+For desktop environments like **Pantheon**,  or **XFCE**, **X11** is typically the default protocol. No changes are needed because these environments either do not support **Wayland** or use it rarely.
 
 ### 5. Sway (Wayland Only)
 
