@@ -24,8 +24,6 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 
 ---
 
-Voici les deux tableaux en Markdown avec les statuts que vous avez demandés :
-
 ### Default Protocol
 
 | Default Protocol | Status       |
