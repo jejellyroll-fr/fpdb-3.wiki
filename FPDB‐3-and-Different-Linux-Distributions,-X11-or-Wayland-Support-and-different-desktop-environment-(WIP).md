@@ -25,7 +25,7 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 | Void Linux      | X11               | LXQt, XFCE, MATE, Cinnamon       | No changes needed (X11 by default)                     | KDE                           |
 | Gentoo          | Wayland           | GNOME, KDE                       | Edit GDM3 or SDDM config file (see below)              | KDE, XFCE, LXQt                      |
 | Slackware       | X11               | KDE, XFCE                        | No changes needed (X11 by default)                     | KDE, XFCE, LXQt                      |
-| MX Linux        | X11               | XFCE, Fluxbox                    | No changes needed (X11 by default)                     | KDE, GNOME, LXQt                     |
+| MX Linux        | X11               | XFCE, Fluxbox                    | No changes needed (X11 by default)                     | KDE,  LXQt                     |
 | Garuda Linux    | Wayland           | KDE, GNOME                       | Edit GDM3 or SDDM config file (see below)              | XFCE, LXQt                           |
 | Deepin          | X11               | Deepin                           | No changes needed (X11 by default)                     | KDE                           |
 | Kali Linux      | X11               | GNOME, XFCE                      | No changes needed (X11 by default)                     | KDE, LXQt                            |
