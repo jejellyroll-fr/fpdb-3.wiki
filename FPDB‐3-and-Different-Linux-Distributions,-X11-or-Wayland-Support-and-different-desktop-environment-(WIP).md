@@ -145,8 +145,4 @@ For desktop environments like **Pantheon**, **Cinnamon**, or **XFCE**, **X11** i
 
 **Sway** is a compositor built exclusively for **Wayland**. If you are using **Sway**, switching to **X11** is not possible. You would need to use another window manager, like **GNOME** or **KDE**, to run **X11**.
 
----
 
-## Conclusion
-
-To use **FPDB** with modern Linux distributions, it’s crucial to switch to **X11** if **Wayland** is the default display protocol. By editing the configuration files of **GDM3** (for GNOME and Unity) or **SDDM** (for KDE Plasma), you can make this switch permanent, ensuring compatibility with applications that require **X11**.
