@@ -9,18 +9,18 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 
 ## Table of Linux Distributions and Display Protocols
 
-| Distribution            | Default Protocol      | Compositor / Window Manager          | How to Switch from Wayland to X11      |
-|-------------------------|-----------------------|--------------------------------------|----------------------------------------|
-| **Ubuntu**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
-| **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
-| **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |
-| **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |
-| **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
-| **Manjaro**             | Wayland               | KDE, GNOME                           | Edit GDM3 or SDDM config file (see below) |
-| **Linux Mint**          | X11                   | Cinnamon, MATE, XFCE                 | No changes needed (X11 by default)     |
-| **OpenSUSE**            | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |
-| **Elementary OS**       | X11                   | Pantheon                             | No changes needed (X11 by default)     |
-| **Zorin OS**            | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |
+| Distribution            | Default Protocol      | Compositor / Window Manager          | How to Switch from Wayland to X11      |Switch to Compositor / Window Manager|
+|-------------------------|-----------------------|--------------------------------------|----------------------------------------|----------| 
+| **Ubuntu**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |KDE, XFCE, LXQt|
+| **Fedora**              | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |        |
+| **Debian**              | X11                   | GNOME, KDE, XFCE                     | No changes needed (X11 by default)     |    |
+| **Arch Linux**          | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |     |
+| **Pop!_OS**             | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |    |
+| **Manjaro**             | Wayland               | KDE, GNOME                           | Edit GDM3 or SDDM config file (see below) |    |
+| **Linux Mint**          | X11                   | Cinnamon, MATE, XFCE                 | No changes needed (X11 by default)     |     |
+| **OpenSUSE**            | Wayland               | GNOME, KDE                           | Edit GDM3 or SDDM config file (see below) |    |
+| **Elementary OS**       | X11                   | Pantheon                             | No changes needed (X11 by default)     |     |
+| **Zorin OS**            | Wayland               | GNOME                                | Edit the GDM3 config file (see below)  |    |
 
 ---
 
