@@ -19,15 +19,15 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 | Manjaro         | Wayland           | KDE, GNOME                       | Edit GDM3 or SDDM config file (see below)              | KDE, XFCE, LXQt                      |
 | Linux Mint      | X11               | Cinnamon, MATE, XFCE             | No changes needed (X11 by default)                     | KDE, XFCE, LXQt                      |
 | OpenSUSE        | Wayland           | GNOME, KDE                       | Edit GDM3 or SDDM config file (see below)              | KDE, XFCE, LXQt                      |
-| Elementary OS   | X11               | Pantheon                         | No changes needed (X11 by default)                     |                                       |
+| Elementary OS   | X11               | Pantheon                         | No changes needed (X11 by default)                     |  KDE, XFCE, LXQt                                     |
 | Zorin OS        | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE, LXQt                      |
-| Solus           | X11               | Budgie, GNOME, MATE              | No changes needed (X11 by default)                     | KDE, XFCE                            |
+| Solus           | X11               | Budgie, GNOME, MATE              | No changes needed (X11 by default)                     |KDE, XFCE, LXQt                         |
 | Void Linux      | X11               | LXQt, XFCE, MATE, Cinnamon       | No changes needed (X11 by default)                     | KDE                           |
 | Gentoo          | Wayland           | GNOME, KDE                       | Edit GDM3 or SDDM config file (see below)              | KDE, XFCE, LXQt                      |
 | Slackware       | X11               | KDE, XFCE                        | No changes needed (X11 by default)                     | KDE, XFCE, LXQt                      |
 | MX Linux        | X11               | XFCE, Fluxbox                    | No changes needed (X11 by default)                     | KDE,  LXQt                     |
 | Garuda Linux    | Wayland           | KDE, GNOME                       | Edit GDM3 or SDDM config file (see below)              | XFCE, LXQt                           |
-| Deepin          | X11               | Deepin                           | No changes needed (X11 by default)                     | KDE                           |
+| Deepin          | X11               | Deepin                           | No changes needed (X11 by default)                     |                            |
 | Kali Linux      | X11               | GNOME, XFCE                      | No changes needed (X11 by default)                     | KDE, LXQt                            |
 | CentOS Stream   | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE                            |
 | Red Hat Linux   | Wayland           | GNOME                            | Edit the GDM3 config file (see below)                  | KDE, XFCE                            |
@@ -52,7 +52,7 @@ This wiki explains how to identify whether your distribution uses **X11** or **W
 | LXQt                        | ✔️            |
 | Cinnamon                    | ❌            |
 | MATE                        |             |
-| Pantheon                    |  |
+| Pantheon                    |~ Bugs   |
 | Openbox                     |             |
 | i3 (Tiling WM)              |             |
 | Awesome WM                  |             |
