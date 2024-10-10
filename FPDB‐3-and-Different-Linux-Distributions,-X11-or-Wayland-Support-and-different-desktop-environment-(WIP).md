@@ -1,4 +1,4 @@
-# FPDB-3 and Different Linux Distributions, X11 or Wayland Support and different desktop environment (WIP)
+
 ## Introduction
 
 Linux distributions use two main display protocols: **X11** (also known as **Xorg**) and **Wayland**. In certain cases, like with **FPDB** (Free Poker Database), only **X11** is supported. If your Linux distribution uses **Wayland** as the default protocol, you must switch to **X11** to ensure FPDB functions correctly.
