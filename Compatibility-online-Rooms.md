@@ -39,3 +39,9 @@
 |             |         |                  |           | Omaha               | KO      | KO    | KO    | KO     | KO  | ✔         |
 |             |         |                  | SNG       | HexaPro             | KO      | KO    | KO    | KO     | KO  | ✔         |
 |             |         |                  | MTT       | Bounty              | KO      | KO    | KO    | KO     | KO  | ✔         |
+
+## Com online Rooms
+
+## Italian online Rooms
+
+
