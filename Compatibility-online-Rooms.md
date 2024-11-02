@@ -41,7 +41,24 @@
 |             |         |                  | MTT       | Bounty              | KO      | KO    | KO    | KO     | KO  | ✔         |
 
 ## Com online Rooms
+| Room        | Country | Network          | Game Type | Format Game         | Windows | macOS | Linux | Import | HUD | Tested    |
+|-------------|---------|------------------|-----------|---------------------|---------|-------|-------|--------|-----|-----------|
+| PokerStars  | Com     | PokerStars       | CG        | Hold'em             | OK      | OK    | OK    | OK     | OK  | ✔         |
+|             |         |                  |           | Omaha               | OK      | OK    | OK    | OK     | OK  | ✔         |
+|             |         |                  | SNG       | Spin & Go           | OK      | OK    | OK    | OK     | OK  | ✔         |
+|             |         |                  | MTT       | Progressive KO      | ?       | ?     | ?     | ?      | ?   | ✘         |
+
+## crypto online Rooms
+| Room        | Country | Network          | Game Type | Format Game         | Windows | macOS | Linux | Import | HUD | Tested    |
+|-------------|---------|------------------|-----------|---------------------|---------|-------|-------|--------|-----|-----------|
+| SWC         | Com     | ?                | CG        | Hold'em             | OK      | OK    | OK    | OK     | OK  | ✔         |
+|             |         |                  |           | Omaha               | OK      | OK    | OK    | OK     | OK  | ✔         |
+|             |         |                  | SNG       | Spin & Go           | ?       | ?     | ?     | ?      | ?   | ✘         |
+|             |         |                  | MTT       | Free                | OK      | OK    | OK    | OK     | OK  | ✔         |
 
 ## Italian online Rooms
 
-
+| PokerStars  | Italy   | PokerStars       | CG        | Hold'em             | ?       | ?     | ?     | ?      | ?   | ✘         |
+|             |         |                  |           | Omaha               | ?       | ?     | ?     | ?      | ?   | ✘         |
+|             |         |                  | SNG       | Spin & Go           | ?       | ?     | ?     | ?      | ?   | ✘         |
+|             |         |                  | MTT       | Progressive KO      | ?       | ?     | ?     | ?      | ?   | ✘         |
