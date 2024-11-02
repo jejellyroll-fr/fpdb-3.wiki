@@ -57,7 +57,8 @@
 |             |         |                  | MTT       | Free                | OK      | OK    | OK    | OK     | OK  | ✔         |
 
 ## Italian online Rooms
-
+| Room        | Country | Network          | Game Type | Format Game         | Windows | macOS | Linux | Import | HUD | Tested    |
+|-------------|---------|------------------|-----------|---------------------|---------|-------|-------|--------|-----|-----------|
 | PokerStars  | Italy   | PokerStars       | CG        | Hold'em             | ?       | ?     | ?     | ?      | ?   | ✘         |
 |             |         |                  |           | Omaha               | ?       | ?     | ?     | ?      | ?   | ✘         |
 |             |         |                  | SNG       | Spin & Go           | ?       | ?     | ?     | ?      | ?   | ✘         |
