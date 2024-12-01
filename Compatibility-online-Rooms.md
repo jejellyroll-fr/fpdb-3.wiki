@@ -16,7 +16,7 @@ Je comprends, je vais compléter les tableaux en ajoutant les salles supplément
 |                  |         |               | SNG       | Expresso/Nitro         | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Don                    | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Mystery                | ?       | ?     | ?     | ?      | ?   | ✘      |
-|                  |         |               |           | Standard               | ?       | ?     | ?     | ?      | ?   | ✘      |
+|                  |         |               |           | Standard               | ?       | ?     | OK     | ?      | ?   | ✘      |
 |                  |         |               |           | KO                     | ?       | ?     | ?     | ?      | ?   | ✘      |
 | PokerStars       | France  | PokerStars    | CG        | Hold'em                | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
