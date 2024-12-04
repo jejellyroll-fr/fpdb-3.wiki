@@ -2,7 +2,7 @@ Je comprends, je vais compléter les tableaux en ajoutant les salles supplément
 
 ---
 
-## French online Rooms
+## French(Portugal and Spain shared pool) online Rooms
 
 | Room             | Country | Network       | Game Type | Format Game            | Windows | macOS | Linux | Import | HUD | Tested |
 |------------------|---------|---------------|-----------|------------------------|---------|-------|-------|--------|-----|--------|
