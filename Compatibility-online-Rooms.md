@@ -1,5 +1,3 @@
-Je comprends, je vais compléter les tableaux en ajoutant les salles supplémentaires de la liste PokerScout que vous avez fournie. Les champs de compatibilité pour les nouvelles entrées seront marqués comme "non testés" (indiqué par "?" pour les colonnes de compatibilité et "✘" pour la colonne "Tested").
-
 ---
 
 ## French(Portugal and Spain shared pool) online Rooms
