@@ -7,37 +7,38 @@ Je comprends, je vais compléter les tableaux en ajoutant les salles supplément
 | Room             | Country | Network       | Game Type | Format Game            | Windows | macOS | Linux | Import | HUD | Tested |
 |------------------|---------|---------------|-----------|------------------------|---------|-------|-------|--------|-----|--------|
 | Winamax          | France  | Winamax       | CG        | Hold'em                | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               |           | Omaha 5 cards          | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Portugal|               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Spain   |               |           | Omaha 5 cards          | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Stud 7 cards           | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Draw 5 cards           | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Floop                  | KO      | KO    | KO    | KO     | KO  | ✔      |
-|                  |         |               |           | Escape Hold'em/Omaha    | OK      | OK    | OK    | OK     | KO  | ✔      |
+|                  |         |               |           | Escape Hold'em/Omaha   | OK      | OK    | OK    | OK     | KO  | ✔      |
 |                  |         |               | SNG       | Expresso/Nitro         | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Don                    | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Mystery                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               |           | Standard               | ?       | ?     | OK     | ?      | ?   | ✘      |
 |                  |         |               |           | KO                     | ?       | ?     | ?     | ?      | ?   | ✘      |
 | PokerStars       | France  | PokerStars    | CG        | Hold'em                | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               |           | Fusion                 | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Portugal|               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Spain   |               |           | Fusion                 | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               | SNG       | Spin & Go              | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               | MTT       | Progressive KO         | ?       | ?     | ?     | ?      | ?   | ✘      |
 | Betclic          | France  | iPoker        | CG        | Hold'em                | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
-|                  |         |               | SNG       | Twister                | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Portugal|               |           | Omaha                  | OK      | OK    | OK    | OK     | OK  | ✔      |
+|                  | Spain   |               | SNG       | Twister                | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               | MTT       | Classic                | OK      | OK    | OK    | OK     | OK  | ✔      |
 | Parions(FDJ)     | France  | iPoker        | CG        | Hold'em                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | SNG       | Twister                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Classic                | ?       | ?     | ?     | ?      | ?   | ✘      |
-| PMU              | France  | PartyPoker    | CG        | Hold'em                | KO      | KO    | KO    | KO     | KO  | ✔      |
-|                  |         |               |           | Omaha                  | KO      | KO    | KO    | KO     | KO  | ✔      |
-|                  |         |               | SNG       | Jackpot Sit & Go       | KO      | KO    | KO    | KO     | KO  | ✔      |
-|                  |         |               | MTT       | Deepstack              | KO      | KO    | KO    | KO     | KO  | ✔      |
+| PMU              | France  | PartyPoker    | CG        | Hold'em                | OK      | KO    | KO    | KO     | OK  | ✔      |
+|                  |         |               |           | Omaha                  | OK      | KO    | KO    | KO     | OK  | ✔      |
+|                  |         |               |           | Spot                   | OK      | KO    | KO    | KO     | KO  | ✔      |
+|                  |         |               | SNG       | Jackpot Sit & Go       | OK      | KO    | KO    | KO     | OK  | ✔      |
+|                  |         |               | MTT       | Deepstack              | ?       | KO    | KO    | KO     | ?   | ✔      |
 | Party/bwin       | France  | PartyPoker    | CG        | Hold'em                | ?       | ?     | ?     | ?      | ?   | ✘      |
-|                  |         |               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
-|                  |         |               | SNG       | Jackpot Sit & Go       | ?       | ?     | ?     | ?      | ?   | ✘      |
+|                  | Portugal|               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
+|                  | Spain   |               | SNG       | Jackpot Sit & Go       | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Deepstack              | ?       | ?     | ?     | ?      | ?   | ✘      |
 | Unibet           | France  | Relax Gaming  | CG        | Hold'em                | KO      | KO    | KO    | KO     | KO  | ✔      |
 |                  |         |               |           | Omaha                  | KO      | KO    | KO    | KO     | KO  | ✔      |
