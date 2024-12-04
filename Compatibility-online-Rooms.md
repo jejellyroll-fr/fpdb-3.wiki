@@ -166,6 +166,7 @@
 | PokerStars         | Italy   | PokerStars       | CG        | Hold'em             | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                    |         |                  |           | Omaha               | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                    |         |                  | SNG       | Spin & Go           | ?       | ?     | ?     | ?      | ?   | ✘      |
+|                    |         |                  |           | Classic             | OK      | ?     | ?     | ?      | OK  | ✔      |
 |                    |         |                  | MTT       | Progressive KO      | ?       | ?     | ?     | ?      | ?   | ✘      |
 | People's Poker     | Italy   | People's Poker   | CG        | Hold'em             | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                    |         |                  |           | Omaha               | ?       | ?     | ?     | ?      | ?   | ✘      |
