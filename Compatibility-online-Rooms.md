@@ -29,11 +29,11 @@
 |                  |         |               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | SNG       | Twister                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Classic                | ?       | ?     | ?     | ?      | ?   | ✘      |
-| PMU              | France  | PartyPoker    | CG        | Hold'em                | OK      | KO    | KO    | KO     | OK  | ✔      |
-|                  |         |               |           | Omaha                  | OK      | KO    | KO    | KO     | OK  | ✔      |
-|                  |         |               |           | Spot                   | OK      | KO    | KO    | KO     | KO  | ✔      |
-|                  |         |               | SNG       | Jackpot Sit & Go       | OK      | KO    | KO    | KO     | OK  | ✔      |
-|                  |         |               | MTT       | Deepstack              | ?       | KO    | KO    | KO     | ?   | ✔      |
+| PMU              | France  | iPoker(new    | CG        | Hold'em                | ?       | ?     | ?     | ?      | ?   | ✔      |
+|                  |         |               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✔      |
+|                  |         |               |           | Spot                   | ?       | ?     | ?     | ?      | ?   | ✔      |
+|                  |         |               | SNG       | Jackpot Sit & Go       | ?       | ?     | ?     | ?      | ?   | ✔      |
+|                  |         |               | MTT       | Deepstack              | ?       | ?     | ?     | ?      | ?   | ✔      |
 | Party/bwin       | France  | PartyPoker    | CG        | Hold'em                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  | Portugal|               |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  | Spain   |               | SNG       | Jackpot Sit & Go       | ?       | ?     | ?     | ?      | ?   | ✘      |
