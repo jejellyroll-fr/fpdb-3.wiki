@@ -173,7 +173,7 @@ Setup and requirements: [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]].
 |                   |         |               |           | Omaha               | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                   |         |               | SNG       | Spin & Go           | ?       | ?     | ?    | ?      | ?   | ✘      |
 |                   |         |               | MTT       | Free                | OK      | OK    | OK    | OK     | OK  | ✔      |
-| CoinPoker         | Com     | CoinPoker     | —         | *(all)*             | —       | —     | —    | **off**| **off** | —  |
+| CoinPoker         | Com     | CoinPoker     | —         | *(support disabled)*| —       | —     | —    | —      | —   | —      |
 | Blockchain Poker  | Crypto  | Blockchain    | CG        | Hold'em             | ?       | ?     | ?    | ?      | ?   | ✘      |
 |                   |         |               |           | Omaha               | ?       | ?     | ?    | ?      | ?   | ✘      |
 |                   |         |               | SNG       | Crypto Sit & Go     | ?       | ?     | ?    | ?      | ?   | ✘      |
@@ -182,14 +182,6 @@ Setup and requirements: [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]].
 |                   |         |               |           | Pot-Limit Omaha     | ?       | ?     | ?    | ?      | ?   | ✘      |
 |                   |         |               | SNG       | Crypto Sit & Go     | ?       | ?     | ?    | ?      | ?   | ✘      |
 |                   |         |               | MTT       | Crypto Tournaments  | ?       | ?     | ?    | ?      | ?   | ✘      |
-
-**CoinPoker is switched off in this build.** Its converter, packet-capture
-pipeline and Unity table detection are all still in the tree and its tests still
-run — but the room is forced off in the configuration, keeps no converter
-binding, and its live-capture tab is hidden. It therefore does not appear in site
-preferences, report filters, auto-import or the HUD. The switch is `DISABLED_SITES`
-in `fpdb_3_legacy/disabled_sites.py`; re-enabling it is a one-line change, not a
-restoration of deleted files.
 
 ---
 
