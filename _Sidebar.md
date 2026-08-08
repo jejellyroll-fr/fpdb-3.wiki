@@ -1,0 +1,39 @@
+### Getting started
+
+- [[Home]]
+- [[Installation]]
+- [[Quickstart]]
+- [[Databases]]
+- [[Release notes 3.6.0|Release-notes-3.6.0]]
+
+### Rooms
+
+- [[Compatibility online Rooms|Compatibility-online-Rooms]]
+
+### HUD
+
+- [[HUD — installation and first run|HUD-installation-and-first-run]]
+- [[HUD — configuration from the GUI|HUD-configuration-from-the-GUI]]
+- [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]]
+- [[HUD — importing a PokerTracker 4 layout|HUD-importing-a-PokerTracker-4-layout]]
+- [[HUD — troubleshooting|HUD-troubleshooting]]
+- [[HUD_config.xml reference|How-to-Set-Up-and-Use-the-HUD-with-fpdb‐3-by-editing-HUD_config.xml]]
+
+### Analysis
+
+- [[Hand Replayer|Hand-Replayer]]
+- [[Auto Notes|Auto-Notes]]
+- [[Reports and graphs|Reports-and-graphs]]
+- [[Statistics reference|Statistics-reference]]
+
+### Platforms
+
+- [[Linux, X11 and Wayland|FPDB‐3-and-Different-Linux-Distributions,-X11-or-Wayland-Support-and-different-desktop-environment-(WIP)]]
+
+### Contributing
+
+- [[Branches and releases|How-to-contribute:-a-Gitflow‐inspired-struture]]
+- [[Architecture]]
+- [[Adding a room parser|Adding-a-room-parser]]
+- [[Translations]]
+- [[Screenshots and privacy|Screenshots-and-privacy]]

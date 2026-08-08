@@ -1,15 +1,16 @@
 # HUD
 
-## General overview
+This page has been split. Depending on what you are after:
 
-- main thread
-    - opens a [ZeroMQ](https://zeromq.org) local socket (default port 5555) -> Importer.py
-    - when user clicks on "Start auto-import", run `HUD_main.pyw`
-    - look to recently modified files in user-defined auto-import directories
-    - scan those files reguraly (each second by default) to look for hands history
-    - send those information to `HUD_main` process via ZMQ socket
-- `HUD_main` process
-    - listen for incoming messages (listening local socket)
-    - when hands are incoming:
-        - searches for windows with names matching table name
-        - if a match is found, start HUD display
+**Using the HUD**
+
+- [[HUD — installation and first run|HUD-installation-and-first-run]]
+- [[HUD — configuration from the GUI|HUD-configuration-from-the-GUI]]
+- [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]]
+- [[HUD — importing a PokerTracker 4 layout|HUD-importing-a-PokerTracker-4-layout]]
+- [[HUD — troubleshooting|HUD-troubleshooting]]
+- [[HUD_config.xml reference|How-to-Set-Up-and-Use-the-HUD-with-fpdb‐3-by-editing-HUD_config.xml]]
+
+**How it works inside**
+
+- [[Architecture]]

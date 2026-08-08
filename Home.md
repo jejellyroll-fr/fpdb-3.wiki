@@ -1,19 +1,60 @@
-Welcome to the fpdb-3 wiki!
+# fpdb-3
 
-## Usage
+fpdb-3 imports your hand histories, stores them in a database you own, and puts
+statistics back in front of you — as a real-time HUD over the table, and as
+reports, graphs and a hand replayer afterwards.
 
-To run the program, refer to the README file: https://github.com/jejellyroll-fr/fpdb-3
+It is free software (AGPL v3), it runs on Linux, macOS and Windows, and it keeps
+everything on your machine: there is no account, no upload, and no server.
 
-### HUD
+**Current release: 3.6.0** — see [[Release notes 3.6.0|Release-notes-3.6.0]].
 
-![](Images/hud.webp)
+## Start here
 
-- to make HUD works, site's windows titles must contains room names. For example: "Wianamax - Nice 06"
-    - -> to make it possible, you need to **disable [Winamax playground](https://www.winamax.fr/winamax-mode-emploi_logiciel-poker_le-playground)** so each table will correspond to one and only one table
-- make sure you gave the correct path where hands are written in auto-import field (hands history files search is recursive, so you don't have to worry about giving the *exact* directory, a parent directory will be okay)
-    - example for Winamax on Linux: `/home/[user]/.config/winamax/documents/accounts` (replace [user] by your username)
+| If you want to… | Go to |
+|---|---|
+| Install it, from a binary or from source | [[Installation]] |
+| Get your first hands imported and read your first stats | [[Quickstart]] |
+| Know whether your room is supported | [[Compatibility online Rooms\|Compatibility-online-Rooms]] |
+| Get the HUD onto your tables | [[HUD — installation and first run\|HUD-installation-and-first-run]] |
+| Move off SQLite to PostgreSQL or MySQL | [[Databases]] |
+| Fix a HUD that will not show up | [[HUD — troubleshooting\|HUD-troubleshooting]] |
 
-## Developpement notes
+## What it does
 
-- [A Gitflow-inspired struture, for better collaboration](How-to-contribute:-a-Gitflow‐inspired-struture.md)
-- [HUD overview](HUD.md)
+**Import.** Hand-history converters for 26 rooms. Which of them are covered by
+golden-master tests, which are kept only for reading old archives, and which are
+switched off is recorded in
+[PARSER_SUPPORT.md](https://github.com/jejellyroll-fr/fpdb-3/blob/development/PARSER_SUPPORT.md);
+the per-room, per-format detail is in
+[[Compatibility online Rooms|Compatibility-online-Rooms]]. Rooms that write no
+hand-history file at all — SwC Poker, iPoker — are read by live capture instead.
+
+**HUD.** A stat overlay on the table window, with draggable multiblock layouts,
+positional panels, popups and a per-profile hero toggle. Since 3.6.0 it also
+follows Fast-Fold pools, where the table you are sitting at changes on every
+fold.
+
+**Analysis.** Ring and tournament player stats, opponents report, session stats,
+cash and tournament graphs, a hand replayer with equity and pot-odds readouts, a
+leak detector, and a player profiler.
+
+**Auto Notes.** A rule engine that writes player notes for you, with a visual
+workbench for building the rules.
+
+**Your data.** SQLite by default, PostgreSQL and MySQL/MariaDB supported, all
+three selectable from the GUI, with a migration engine to move between them.
+
+**Your language.** 14 locale catalogues ship with the application; switch at
+runtime from *View → Language*.
+
+## Getting help, and helping
+
+- Bugs and feature requests: [issues](https://github.com/jejellyroll-fr/fpdb-3/issues)
+- Code: [[Branches and releases|How-to-contribute:-a-Gitflow‐inspired-struture]], then [[Architecture]]
+- A room that does not import: [[Adding a room parser|Adding-a-room-parser]]
+- Your language is missing or wrong: [[Translations]]
+
+If you post a screenshot in an issue, please read
+[[Screenshots and privacy|Screenshots-and-privacy]] first — a table window shows
+other people's screen names.
