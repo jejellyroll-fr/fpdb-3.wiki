@@ -5,6 +5,8 @@ opponent limp-called a 3-bet from the small blind with a non-AAxx hand*, and so
 on. It is a rule engine — you choose which rules run, and you can write your own
 without writing code.
 
+![Auto Notes Workbench showing 168 notes generated from demo hands](Images/auto-notes-workbench.png)
+
 Three places in the interface, doing three different things:
 
 | Where | For |

@@ -9,6 +9,8 @@ partypoker **FastForward**, GGPoker **Rush**.
 The classic HUD cannot follow it, and the reason is worth understanding before
 you set it up.
 
+![HUD statistics and profile controls in fpdb's dark theme](Images/ring-player-stats.png)
+
 ## Why it needs a different engine
 
 **The table changes on every fold.** A hand history is written when the hand

@@ -10,6 +10,8 @@ window — the window only tells it where to draw.
 Before starting: you need hands in the database. A HUD over an empty database
 displays nothing and looks broken. Do [[Quickstart]] first.
 
+![A populated HUD statistics dashboard in fpdb](Images/ring-player-stats.png)
+
 ## Starting it
 
 1. *Import → HUD and Auto Import* (`Ctrl+A`).

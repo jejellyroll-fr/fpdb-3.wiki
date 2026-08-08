@@ -7,6 +7,8 @@ The order matters: **tell fpdb who you are, import some history, then read it.**
 The HUD comes after, on [[HUD — installation and first run|HUD-installation-and-first-run]],
 because a HUD with an empty database has nothing to display.
 
+![Imported demo hands in the dark-theme Hand Viewer](Images/hand-viewer.png)
+
 ## 1. Tell fpdb who you are
 
 *Configure → Site Settings*.

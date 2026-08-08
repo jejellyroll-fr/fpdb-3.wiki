@@ -3,6 +3,8 @@
 If you are arriving from PokerTracker 4, you do not have to rebuild your HUD from
 scratch. fpdb reads two of PT4's export formats.
 
+![An imported-style HUD profile open in the fpdb design canvas](Images/hud-preferences.png)
+
 | Menu entry | File | What it brings over |
 |---|---|---|
 | *Configure → Import PT4 HUD (.pt4hud)* | `.pt4hud` | A HUD layout: the stat cells, their labels, and any range-chart popups |

@@ -7,6 +7,8 @@ Download: [releases](https://github.com/jejellyroll-fr/fpdb-3/releases/latest).
 Upgrading from 3.5.x needs no migration; back up your database anyway
 ([[Databases]] explains how).
 
+![The 3.6.0 hand replayer in the dark theme](Images/hand-replayer.png)
+
 ## The HUD on Fast-Fold tables
 
 Fast-Fold pools — Winamax **Go Fast**, **Escape** and **Hold-Up**, and their

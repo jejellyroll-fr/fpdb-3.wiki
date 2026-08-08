@@ -3,6 +3,8 @@
 fpdb ships **14 locale catalogues**. Switch at runtime from *View → Language* —
 no restart, and the choice persists.
 
+![Localized report labels in fpdb's dark theme](Images/ring-player-stats.png)
+
 | | | | |
 |---|---|---|---|
 | `ca_ES` Catalan | `de_DE` German | `es_ES` Spanish | `fr_FR` French |

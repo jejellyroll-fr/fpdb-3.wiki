@@ -3,6 +3,8 @@
 Work down the list. Each step rules something out, and they are ordered by how
 often they are the answer.
 
+![A healthy populated Hand Viewer, useful as an import diagnostic](Images/hand-viewer.png)
+
 ## 1. Is anything being imported?
 
 Open *Import → HUD and Auto Import* and watch the **Log** panel while a hand

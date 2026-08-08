@@ -5,6 +5,8 @@ source. The binary is the shorter road and is what most people want; installing
 from source is what you need to follow `development`, to run the tests, or to
 contribute.
 
+![fpdb running with its dark theme and a populated report](Images/ring-player-stats.png)
+
 ## Requirements
 
 | | |

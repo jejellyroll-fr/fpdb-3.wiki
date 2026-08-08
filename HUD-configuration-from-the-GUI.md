@@ -6,6 +6,8 @@ still can be — the XML reference is
 is the right tool for a bulk change — but the dialogs are where the day-to-day
 work happens.
 
+![HUD profile configuration, design canvas and preview in the dark theme](Images/hud-preferences.png)
+
 Four entries under *Configure* do four different jobs, and the names are close
 enough to be confusing:
 

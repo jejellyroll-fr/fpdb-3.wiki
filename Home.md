@@ -9,6 +9,8 @@ everything on your machine: there is no account, no upload, and no server.
 
 **Current release: 3.6.0** — see [[Release notes 3.6.0|Release-notes-3.6.0]].
 
+![fpdb ring-player dashboard in the dark theme](Images/ring-player-stats.png)
+
 ## Start here
 
 | If you want to… | Go to |

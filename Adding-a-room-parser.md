@@ -4,6 +4,8 @@ How to make fpdb read a room it does not read today, or fix one it reads badly.
 
 Read [[Architecture]] first for where the pieces sit.
 
+![Converted hands as they appear in the populated Hand Viewer](Images/hand-viewer.png)
+
 ## The three support tiers
 
 Every converter sits in one of three tiers, recorded in

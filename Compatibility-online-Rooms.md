@@ -5,6 +5,8 @@ about *rooms and formats*; for the test tier of each converter — golden-covere
 legacy, or switched off — see
 [PARSER_SUPPORT.md](https://github.com/jejellyroll-fr/fpdb-3/blob/development/PARSER_SUPPORT.md).
 
+![PokerStars.COM demo hands imported and displayed by fpdb](Images/hand-viewer.png)
+
 **Legend**
 
 | | |
@@ -206,4 +208,3 @@ Setup and requirements: [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]].
 |                    |         |                  |           | Pot-Limit Omaha     | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                    |         |                  | SNG       | Sit & Go            | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                    |         |                  | MTT       | Rapid Tournaments   | ?       | ?     | ?     | ?      | ?   | ✘      |
-

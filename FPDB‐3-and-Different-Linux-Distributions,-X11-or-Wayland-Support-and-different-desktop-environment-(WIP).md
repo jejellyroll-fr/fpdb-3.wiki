@@ -5,6 +5,8 @@ Linux distributions use two main display protocols: **X11** (also known as **Xor
 
 This wiki explains how to identify whether your distribution uses **X11** or **Wayland** by default, and how to modify the configuration to switch from **Wayland** to **X11** permanently if necessary.
 
+![fpdb's Qt interface rendered with the dark theme](Images/graphs.png)
+
 ---
 
 ## Table of Linux Distributions and Display Protocols
@@ -166,5 +168,4 @@ For desktop environments like **Pantheon**,  or **XFCE**, **X11** is typically t
 ### 5. Sway (Wayland Only)
 
 **Sway** is a compositor built exclusively for **Wayland**. If you are using **Sway**, switching to **X11** is not possible. You would need to use another window manager, like **GNOME** or **KDE**, to run **X11**.
-
 

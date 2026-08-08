@@ -2,6 +2,8 @@
 
 Developer notes. For using fpdb, start at [[Home]].
 
+![The populated reporting UI produced by the import and database layers](Images/ring-player-stats.png)
+
 ## The two processes
 
 fpdb runs the import loop and the HUD in **separate processes**, talking over a

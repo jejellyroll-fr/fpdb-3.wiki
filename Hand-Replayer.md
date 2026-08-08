@@ -7,6 +7,8 @@ facing.
 Open it from *Cash → Hand Viewer* or *Tournament → Tourney Hand Viewer*: filter
 to the hands you want, then open one.
 
+![Hand Replayer stopped on a hero decision with pot odds](Images/hand-replayer.png)
+
 ## Controls
 
 | Control | Does |

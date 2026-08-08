@@ -4,6 +4,8 @@
 
 The **HUD (Heads-Up Display)** in **fpdb-3** is included with the main program download. The HUD launches automatically when you start an auto-import in **fpdb-3b**. The HUD and **fpdb-3** share the same configuration file, **HUD_config.xml**, as well as the **fpdb-3** database. The HUD currently only reads from the database.
 
+![The HUD configuration represented in fpdb's visual editor](Images/hud-preferences.png)
+
 #### Running the HUD
 
 1. **Open fpdb-3** and select **Auto Import and HUD** from the **Import** menu.

@@ -2,6 +2,8 @@
 
 **The reference lives in the application, not on this page.**
 
+![Searchable Stats Guide showing the VPIP definition and formula](Images/stats-guide.png)
+
 *Help → Stats Guide* opens a searchable guide to all 54 statistics fpdb computes,
 in five sections — **Preflop**, **Postflop**, **Showdown**, **Winrate & Rake**,
 **Tournaments**. For each one it gives:

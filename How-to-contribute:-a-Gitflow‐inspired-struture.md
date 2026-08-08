@@ -2,6 +2,8 @@
 
 A Gitflow-inspired structure, for better collaboration.
 
+![One of the application surfaces covered by contributor tests](Images/hand-replayer.png)
+
 ## Branches
 
 | Branch | Created from | Merged into | Holds |

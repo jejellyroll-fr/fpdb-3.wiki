@@ -8,6 +8,8 @@ who was not asked.
 This page is how to produce screenshots without doing that. It applies to wiki
 pages, to issues, and to anything else that leaves your machine.
 
+![A publishable screenshot made entirely from fictional demo players](Images/opponents-report.png)
+
 ## The three cases
 
 | What you are capturing | What to do |

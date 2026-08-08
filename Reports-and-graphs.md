@@ -23,6 +23,8 @@ figures and winrate. Sort by any column.
 Start here. Most questions about your own game are answered by finding your row
 and comparing it to the regulars below it.
 
+![Ring Player Stats dashboard with 4,000 demo hands](Images/ring-player-stats.png)
+
 ### Graphs (`Ctrl+G`)
 
 Your results over time. Three lines:
@@ -40,11 +42,15 @@ invisible on the total.
 **Refresh Graph** re-reads with the current filters; **Export to File** saves the
 image.
 
+![Profit graph generated from the same demo hands](Images/graphs.png)
+
 ### Session Stats (`Ctrl+S`)
 
 Your play cut into sessions rather than hands, with a hand breakdown across the
 levels shown. Useful for questions the hand-by-hand view cannot answer: how long
 your sessions run, and whether the late ones look like the early ones.
+
+![Session graph and session table](Images/session-stats.png)
 
 ### Opponents Report (`Ctrl+O`)
 
@@ -60,10 +66,14 @@ The same statistics aimed outward. Its own controls:
 **Min hands vs hero** is not the same filter as the global minimum-hands: it
 counts hands *against you*, which is the sample your read is actually based on.
 
+![Populated opponents report](Images/opponents-report.png)
+
 ### Hand Viewer
 
 The hands themselves, filterable, and the way into the
 [[Hand Replayer|Hand-Replayer]].
+
+![Hand Viewer with cards, boards and actions](Images/hand-viewer.png)
 
 ## Tournament
 

@@ -4,6 +4,8 @@ fpdb stores everything it imports in a relational database of your own. Three
 backends are supported, all three configured from *File → Databases…*, and you
 can move your data between them without exporting anything by hand.
 
+![A populated session report backed by the fpdb database](Images/session-stats.png)
+
 | Backend | Good for | Notes |
 |---|---|---|
 | **SQLite** | Getting started, small to medium archives | The default. One file, no server, no configuration. |

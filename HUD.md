@@ -2,6 +2,8 @@
 
 This page has been split. Depending on what you are after:
 
+![The dark-theme HUD profile editor and live preview](Images/hud-preferences.png)
+
 **Using the HUD**
 
 - [[HUD — installation and first run|HUD-installation-and-first-run]]
