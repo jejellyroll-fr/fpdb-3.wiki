@@ -35,7 +35,7 @@ to `OK` or `KO` is a real contribution. If you attach a screenshot, please read
 |                  |         |               |           | Floop                  | KO      | KO    | KO    | KO     | KO  | ✔      |
 |                  |         |               |           | Escape Hold'em/Omaha   | OK      | OK    | OK    | OK     | OK¹ | ✔      |
 |                  |         |               |           | Go Fast                | OK      | OK    | OK    | OK     | OK¹ | ✔      |
-|                  |         |               |           | Splash Pot / Drop Pot  | OK      | OK    | OK    | OK     | OK¹ | ✘      |
+|                  |         |               |           | Splash Pot / Drop Pot  | OK      | OK    | OK    | OK     | OK¹ | ✔      |
 |                  |         |               | SNG       | Expresso/Nitro         | OK      | OK    | OK    | OK     | OK  | ✔      |
 |                  |         |               |           | Don                    | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Mystery                | ?       | ?     | ?     | ?      | ?   | ✘      |
