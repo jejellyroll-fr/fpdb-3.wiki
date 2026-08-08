@@ -1,175 +1,202 @@
-### How to Set Up and Use the HUD with fpdb-3
+# Configure and use the HUD in fpdb-3
 
-#### Overview
+The HUD (Heads-Up Display) is included with fpdb-3. It starts with auto-import, reads the imported hands from the fpdb database, and overlays statistics on detected poker-table windows.
 
-The **HUD (Heads-Up Display)** in **fpdb-3** is included with the main program download. The HUD launches automatically when you start an auto-import in **fpdb-3b**. The HUD and **fpdb-3** share the same configuration file, **HUD_config.xml**, as well as the **fpdb-3** database. The HUD currently only reads from the database.
+For normal configuration, use the visual editor in **Configure → HUD Preferences**. Direct editing of `HUD_config.xml` is still supported, but is intended for advanced configuration, troubleshooting, and settings that are easier to maintain as XML.
 
-![The HUD configuration represented in fpdb's visual editor](Images/hud-preferences.png)
+![The HUD profile editor in fpdb-3](Images/hud-preferences.png)
 
-#### Running the HUD
+## Start the HUD
 
-1. **Open fpdb-3** and select **Auto Import and HUD** from the **Import** menu.
-2. An auto-import window will appear. Check that the hand history directories are correct. If they aren't, select the correct folder. Ensure you select a **directory**, not an individual file.
-3. Adjust the import interval if necessary. The default is 2 seconds. If unsure, leave it unchanged.
-4. Click **Start Auto Import** to begin importing hands and start the HUD.
+1. Open **Configure → Site Settings** and enable your poker room.
+2. Check that the hand-history directory points to a directory, not to an individual hand-history file.
+3. Open **Import → HUD and Auto Import**.
+4. Check the directories shown by auto-import.
+5. Leave **Time between imports** at its default value of **5 seconds**, or adjust it if required.
+6. Select **Start Auto Import**.
 
-The HUD will overlay statistics on the table windows as hands are imported.
+fpdb imports new hands and launches the HUD process. Statistics appear after hands have been imported and fpdb has matched the poker table.
 
-#### Customizing the HUD
+If the HUD does not appear, first check:
 
-The **HUD_config.xml** file allows you to customize the layout, colors, opacity, and the stats displayed. By default, the HUD stats are shown in **2 rows** and **3 columns**, displaying the following information:
+- that the poker room is enabled;
+- that its hand-history directory is correct;
+- that the poker client is saving hand histories;
+- that the table name and game type are supported;
+- the auto-import log for converter or table-detection errors.
 
-| Default Stats           | Meaning                                                 |
-|-------------------------|---------------------------------------------------------|
-| VPIP                    | Voluntarily Put $ In Pot (participation in the pot)      |
-| PFR                     | Preflop Raise %                                          |
-| Fold Freq 1             | Flop fold frequency                                      |
-| # Hands                 | Number of hands played                                  |
-| WTSD                    | Went To Showdown (frequency of going to showdown)        |
-| WMSD                    | Won Money at Showdown (win percentage at showdown)       |
+## Configure the HUD from the GUI
 
-##### Customization Examples
+Open **Configure → HUD Preferences**. This is the recommended configuration path because it validates the structure written to `HUD_config.xml`.
 
-Here are some examples of what you can change in the **HUD_config.xml** file:
+The editor provides four main areas:
 
-1. **Change the number of rows and columns**:
+- **Statistics** — create or duplicate a HUD profile, arrange panels and statistics on the design canvas, and configure colors, labels, click actions, and popups.
+- **Popup Windows** — create and preview the popup shown for a statistic.
+- **Profile Select** — select a profile by site, game, format, limit, seat count, number of active players, or table speed.
+- **General Settings** — configure shared HUD behavior.
 
-   ```xml
-        <ss name="draw_default" rows="2" cols="3" xpad="1" ypad="0">
-            <stat _rowcol="(1,1)" _stat_name="vpip" popup="default" tip="" click=""/>
-            <stat _rowcol="(1,2)" _stat_name="pfr" popup="default" tip="" click=""/>
-            <stat _rowcol="(1,3)" _stat_name="ffreq1" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,1)" _stat_name="n" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,2)" _stat_name="wtsd" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,3)" _stat_name="wmsd" popup="default" tip="" click=""/>
-        </ss>
-   ```
+Use **Save Changes** when finished. If an already-running HUD does not refresh as expected, stop and restart auto-import.
 
-2. **Change the background and text colors**:
+## Edit HUD_config.xml manually
 
-   ```xml
-   <aw name="Classic_HUD" module="Aux_Classic_Hud" class="Classic_HUD" bgcolor="#000000" fgcolor="#FFFFFF" font="Sans" font_size="8" opacity="0.8"/>
-   ```
+Before editing, close fpdb and make a backup of the active `HUD_config.xml`. A missing quote, invalid XML character, or reference to a nonexistent profile can prevent the configuration from loading.
 
-3. **Change HUD window opacity**:
+The relevant sections are:
 
-   The `opacity` attribute can be adjusted to make the HUD windows more or less transparent.
+| Section | Purpose |
+| --- | --- |
+| `<supported_games>` | Default HUD profile and auxiliary windows for each game |
+| `<aux_windows>` | HUD implementation, shared colors, font, and opacity |
+| `<layout_sets>` | Window coordinates for each table size and poker-room layout |
+| `<stat_sets>` | HUD profiles, panels, grid positions, and statistics |
+| `<popup_windows>` | Popup contents and presentation |
+| `<supported_sites>` | Site-specific layout assignments and hand-history paths |
+| `<hud_profile_rules>` | Context-sensitive profile selection rules |
 
-4. **Seat and window layout**:
+### Current default profiles
 
-   Here’s an example for a **6-player table**:
+There is no longer one universal 2×3 default HUD. The selected profile depends on the game and format. For example, the current Hold'em defaults are:
 
-   ```xml
-   <layout max="6" width="792" height="546">
-       <location seat="1" x="681" y="119" />
-       <location seat="2" x="681" y="301" />
-       <location seat="3" x="487" y="369" />
-       <location seat="4" x="226" y="369" />
-       <location seat="5" x="0" y="301" />
-       <location seat="6" x="0" y="119" />
-       <location common="1" x="323" y="232" />
-   </layout>
-   ```
+| Game | Format | Profile | Grid |
+| --- | --- | --- | --- |
+| Hold'em | Cash | `holdem_cg_expert` | 5×4 |
+| Hold'em | Tournament | `mtt_holdem_nl` | 5×4 |
+| Draw | Cash | `draw_cg_default` | 4×4 |
+| Draw | Tournament | `mtt_draw` | 4×4 |
 
-   This places stats for each seat around the virtual poker table.
-
-5. **Popup Configuration**:
-
-   Each stat can have a **popup** displayed when clicked. Here’s an example popup configuration:
-
-   ```xml
-   <popup_windows>
-        <pu pu_name="holdring_main" pu_class="Submenu">
-            <pu_stat pu_stat_name="playername"/>
-            <pu_stat pu_stat_name="general" pu_stat_submenu="default"/>            
-            <pu_stat pu_stat_name="preflop" pu_stat_submenu="hold_pre"/>
-            <pu_stat pu_stat_name="flop" pu_stat_submenu="hold_flop"/>
-            <pu_stat pu_stat_name="turn" pu_stat_submenu="hold_turn"/>
-            <pu_stat pu_stat_name="river" pu_stat_submenu="hold_river"/>
-            <pu_stat pu_stat_name="hands seen" pu_stat_submenu="hold_starthands"/>
-        </pu>  
-   </popup_windows>
-   ```
-
-   You can create multiple popups and assign them to different stats.
-
-#### Available Stats
-
-Here is a list of available stats in **HUD_config.xml** and their meanings for different game formats:
-
-##### Cash Game Stats (Ring Game):
-
-| Stat                  | Description                                                |
-|-----------------------|------------------------------------------------------------|
-| VPIP                  | Voluntarily Put $ In Pot (participation in the pot)         |
-| PFR                   | Preflop Raise %                                             |
-| PF3                   | 3-bet preflop %                                            |
-| PF4                   | 4-bet preflop %                                            |
-| AggFac                | Aggression Factor                                          |
-| AggFreq               | Aggression Frequency                                       |
-| ContBet               | Continuation Bet %                                         |
-| Saw_F                 | Saw Flop %                                                  |
-| W$SD                  | Won Money at Showdown                                       |
-| Total Profit          | Total Profit                                                |
-| BB/100                | Big Bets won per 100 hands                                  |
-| Fold to Steal         | % Folded blinds to steal                                    |
-| Three_Bet             | % 3-bet preflop                                             |
-| Fold to 3-bet         | % Folded to 3-bet preflop                                   |
-| AggFreq Flop          | Aggression Frequency on the Flop                            |
-| AggFreq Turn          | Aggression Frequency on the Turn                            |
-| AggFreq River         | Aggression Frequency on the River                           |
-| Fold to ContBet Flop  | % Folded to continuation bet on the flop                    |
-| Fold to ContBet Turn  | % Folded to continuation bet on the turn                    |
-| Fold to ContBet River | % Folded to continuation bet on the river                   |
-
-##### Tournament Stats:
-
-| Stat                    | Description                                               |
-|-------------------------|-----------------------------------------------------------|
-| M Ratio                 | M Ratio (measures stack depth)                            |
-| BB Stack                | Stack size in Big Blinds                                   |
-| VPIP                    | Voluntarily Put $ In Pot                                   |
-| PFR                     | Preflop Raise %                                            |
-| 3Bet Preflop            | 3-bet preflop %                                            |
-| 4Bet Preflop            | 4-bet preflop %                                            |
-| AggFac                  | Aggression Factor                                          |
-| AggFreq                 | Aggression Frequency                                       |
-| ContBet                 | Continuation Bet %                                         |
-| Saw Flop                | % of hands where the player saw the flop                   |
-| Went to Showdown (WTSD) | % of hands where the player went to showdown               |
-| Won at Showdown (W$SD)  | % of money won at showdown                                 |
-| Steal %                 | Steal %                                                    |
-| Fold to Steal           | % Folded to steal                                          |
-| Squeeze                 | % Squeeze preflop                                          |
-| Fold to 3Bet            | % Folded to 3-bet preflop                                  |
-| Fold to 4Bet            | % Folded to 4-bet preflop                                  |
-| Profit per 100 hands    | Profit per 100 hands                                       |
-| Big bets/100 hands      | Big bets won per 100 hands                                 |
-
-These stats can be configured via the **HUD_config.xml** file, and you can adjust them based on your preferences. For example, for a tournament, you might configure the file like this:
+The default bindings are declared under `<supported_games>`:
 
 ```xml
-        <ss name="draw_default" rows="2" cols="3" xpad="1" ypad="0">
-            <stat _rowcol="(1,1)" _stat_name="vpip" popup="default" tip="" click=""/>
-            <stat _rowcol="(1,2)" _stat_name="pfr" popup="default" tip="" click=""/>
-            <stat _rowcol="(1,3)" _stat_name="ffreq1" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,1)" _stat_name="n" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,2)" _stat_name="wtsd" popup="default" tip="" click=""/>
-            <stat _rowcol="(2,3)" _stat_name="wmsd" popup="default" tip="" click=""/>
-        </ss>
+<game game_name="holdem" aux="ClassicHud, mucked">
+    <game_stat_set game_type="tour" stat_set="mtt_holdem_nl"/>
+    <game_stat_set game_type="ring" stat_set="holdem_cg_expert"/>
+</game>
 ```
 
-#### HUD Window and Popup Configuration
+### Create a statistic profile
 
-To display specific windows for games or poker sites, you can define **layouts** in the **HUD_config.xml** file. For example, for **PokerStars**, you can customize a layout for tournaments and cash games by adding layout sets.
-
-##### Example for PokerStars:
+A simple 2×3 profile can still be defined as a `<ss>` element inside `<stat_sets>`:
 
 ```xml
-<site site_name="PokerStars" enabled="True">
-    <layout_set game_type="ring" ls="ps_default" />
-    <layout_set game_type="tour" ls="ps_default" />
-</site>
+<ss name="my_holdem_hud" rows="2" cols="3" xpad="1" ypad="0">
+    <stat _rowcol="(1,1)" _stat_name="vpip" popup="default" tip="" click=""/>
+    <stat _rowcol="(1,2)" _stat_name="pfr" popup="default" tip="" click=""/>
+    <stat _rowcol="(1,3)" _stat_name="three_B" popup="default" tip="" click=""/>
+    <stat _rowcol="(2,1)" _stat_name="n" popup="default" tip="" click=""/>
+    <stat _rowcol="(2,2)" _stat_name="wtsd" popup="default" tip="" click=""/>
+    <stat _rowcol="(2,3)" _stat_name="wmsd" popup="default" tip="" click=""/>
+</ss>
 ```
 
-In this case, **ps_default** is defined as the default layout for PokerStars for both cash games and tournaments. You can set similar configurations for other sites like **PartyPoker**, **Winamax**, etc.
+The value of `_stat_name` must be a real fpdb statistic identifier. Display names such as “Fold to 3-bet” or “Total Profit” cannot be pasted into this attribute unless they are also valid identifiers. Use **Help → Stats Guide** in fpdb for the current searchable list, and see the [statistics reference](Statistics-reference) for definitions.
+
+To make the profile the default for Hold'em cash games, update the existing ring binding:
+
+```xml
+<game_stat_set game_type="ring" stat_set="my_holdem_hud"/>
+```
+
+Do not add a second conflicting binding for the same game and format.
+
+### Select profiles by table context
+
+The `<hud_profile_rules>` section can override the game default. This is the XML equivalent of the **Profile Select** tab.
+
+```xml
+<hud_profile_rules>
+    <hud_profile_rule
+        site="Winamax"
+        game="holdem"
+        game_type="ring"
+        limit="nl"
+        seats="6"
+        speed="fast"
+        profile="my_holdem_hud"
+        priority="10"/>
+</hud_profile_rules>
+```
+
+Supported selectors are `site`, `game`, `game_type`, `limit`, `seats`, `players`, and `speed`. Use `all` to match any value. The most specific matching rule wins; `priority` resolves equally specific rules. If no rule matches, fpdb uses the profile from `<supported_games>`.
+
+### Change HUD colors, font, or opacity
+
+The current classic HUD auxiliary window is named `ClassicHud`:
+
+```xml
+<aw name="ClassicHud"
+    module="Aux_Classic_Hud"
+    class="ClassicHud"
+    bgcolor="#000000"
+    fgcolor="#FFFFFF"
+    font="Sans"
+    font_size="8"
+    opacity="0.8"/>
+```
+
+`opacity` ranges from transparent to opaque. Statistic-level text, background, and threshold colors can be set on individual `<stat>` elements or more safely from **HUD Preferences**.
+
+### Configure table positions
+
+Layouts are grouped in a named `<ls>` inside `<layout_sets>`. Each `<layout>` defines coordinates for one table size:
+
+```xml
+<ls name="my_room_layout">
+    <layout max="6" width="792" height="546">
+        <location seat="1" x="663" y="48"/>
+        <location seat="2" x="664" y="293"/>
+        <location seat="3" x="563" y="402"/>
+        <location seat="4" x="120" y="401"/>
+        <location seat="5" x="32" y="291"/>
+        <location seat="6" x="12" y="46"/>
+        <location common="1" x="323" y="232"/>
+    </layout>
+</ls>
+```
+
+Assign the layout inside the existing site entry:
+
+```xml
+<layout_set game_type="ring" ls="my_room_layout"/>
+<layout_set game_type="tour" ls="my_room_layout"/>
+```
+
+Keep the site's other attributes, paths, preferred-seat entries, and network setting intact.
+
+### Configure a popup
+
+Popups are defined inside `<popup_windows>` and referenced by the `popup` attribute of a statistic:
+
+```xml
+<pu pu_name="my_preflop_popup" pu_class="default">
+    <pu_stat pu_stat_name="n"/>
+    <pu_stat pu_stat_name="vpip"/>
+    <pu_stat pu_stat_name="pfr"/>
+    <pu_stat pu_stat_name="three_B"/>
+    <pu_stat pu_stat_name="four_B"/>
+    <pu_stat pu_stat_name="f_3bet"/>
+</pu>
+```
+
+Then assign it to a HUD statistic:
+
+```xml
+<stat _rowcol="(1,1)" _stat_name="vpip"
+      popup="my_preflop_popup" tip="" click=""/>
+```
+
+The GUI also supports richer popup types and provides a preview, so **HUD Preferences → Popup Windows** is preferable for new popup designs.
+
+## Player notes and database access
+
+The HUD is not strictly read-only. It reads statistics from the database, but current profiles can also expose `playershort` or `player_note` with `click="open_comment_dialog"`. Double-clicking such a statistic opens the player-notes dialog and can save a manual note to the database.
+
+## Validate manual changes
+
+After saving, validate that the file is well-formed XML:
+
+```bash
+python -c "import xml.etree.ElementTree as ET; ET.parse('HUD_config.xml')"
+```
+
+No output means the XML is well formed. This only checks XML syntax; fpdb must still be able to resolve every referenced profile, popup, layout, game, and site.
