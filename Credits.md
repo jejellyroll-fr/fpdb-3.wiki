@@ -34,12 +34,16 @@ the names are preserved in `contributors.txt`.
 Testers and forum supporters included xaviax, Dog, uncooper and many others
 whose names were not recorded.
 
-## Python 3 continuation
+## FPDB-3 continuation and special thanks
 
 - MegaphoneJon — Python 3 adaptation lineage.
 - ChazDazzle — Python 3 adaptation and ongoing project contributions.
-- Bruno Duyé / `brunetton` — parser, HUD, logging and quality improvements.
-- Carl Gherardi — continued contributions to the Python 3 repository.
-- Samuele Fiorin / `sf-87` — parser fixes, tournament statistics, GUI
-  improvements and cleanup.
+- Bruno Duyé (`brunetton`), Carl Gherardi and Samuele Fiorin (`sf-87`) —
+  special thanks for their contributions, encouragement and support, which
+  helped keep FPDB-3 moving forward.
 - jejellyroll-fr — current fpdb-3 maintenance, releases and documentation.
+
+Thanks also to all FPDB users for their kind feedback, testing, bug reports,
+feature ideas and encouraging messages.
+
+Join the FPDB community on [Discord](https://discord.gg/XTA3kdKKG).
