@@ -23,7 +23,7 @@ figures and winrate. Sort by any column.
 Start here. Most questions about your own game are answered by finding your row
 and comparing it to the regulars below it.
 
-![Ring Player Stats dashboard with 4,000 demo hands](Images/ring-player-stats.png)
+![Ring Player Stats dashboard with 2,000 fictional demo hands](Images/ring-player-stats.png)
 
 ### Graphs (`Ctrl+G`)
 
