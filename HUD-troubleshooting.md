@@ -63,15 +63,18 @@ or set `FPDB_FORCE_X11=1`. Per-distribution and per-desktop notes:
 
 ### macOS
 
-Two separate permissions, in *System Settings → Privacy & Security*:
+Three permissions may be involved, in *System Settings → Privacy & Security*:
 
 | Permission | Needed for |
 |---|---|
 | **Screen Recording** | Seeing window titles and geometry at all |
 | **Accessibility** | Reading window contents — Fast-Fold seat detection |
+| **Automation** | Querying System Events when the AppleScript window fallback is used |
 
-fpdb prompts for these on first run and logs whether it has them. Grant, then
-**restart fpdb** — macOS does not apply either to an already-running process.
+FPDB's **macOS Permissions…** action checks and opens the relevant settings
+panes for missing grants. Grant them, then **restart FPDB** — macOS does not
+apply Accessibility or Automation changes to an already-running process. See
+[[macOS permissions and Gatekeeper|macOS-permissions-and-Gatekeeper]].
 
 ### Windows
 
@@ -122,9 +125,11 @@ python fpdb_3_legacy/HUD_main.pyw
 
 ## Reporting it
 
-Open an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) with:
+Open an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) with the required
+FPDB version first, then include:
 
-- fpdb version, operating system, and — on Linux — X11 or Wayland
+- FPDB version from *Help → About* (or the exact release tag/commit)
+- operating system, and — on Linux — X11 or Wayland
 - the room, the game format, and the exact window title of a table that fails
 - the relevant part of the log
 - whether classic tables work and only Fast-Fold ones fail, or the reverse

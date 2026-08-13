@@ -7,7 +7,7 @@ reports, graphs and a hand replayer afterwards.
 It is free software (AGPL v3), it runs on Linux, macOS and Windows, and it keeps
 everything on your machine: there is no account, no upload, and no server.
 
-**Current release: 3.6.0** — see [[Release notes 3.6.0|Release-notes-3.6.0]].
+**Current release: 3.7.0** — see [[Release notes 3.7.0|Release-notes-3.7.0]].
 
 ![fpdb ring-player dashboard in the dark theme](Images/ring-player-stats.png)
 
@@ -35,7 +35,14 @@ hand-history file at all — SwC Poker, iPoker — are read by live capture inst
 **HUD.** A stat overlay on the table window, with draggable multiblock layouts,
 positional panels, popups and a per-profile hero toggle. Since 3.6.0 it also
 follows Fast-Fold pools, where the table you are sitting at changes on every
-fold.
+fold. In 3.7.0 the FastHUD lifecycle adds single-renderer ownership, duplicate
+HUD interlocks, stale-overlay cleanup, deterministic seat rotation and lock-owner
+diagnostics.
+
+**macOS permissions.** The HUD may need Screen Recording to read table-window
+metadata, Accessibility to inspect seats and position overlays, and Automation
+to query System Events. FPDB has a **macOS Permissions…** action that checks and
+requests the missing grants. See [[macOS permissions and Gatekeeper|macOS-permissions-and-Gatekeeper]].
 
 **Analysis.** Ring and tournament player stats, opponents report, session stats,
 cash and tournament graphs, a hand replayer with equity and pot-odds readouts, a
@@ -57,6 +64,7 @@ runtime from *View → Language*.
 - A room that does not import: [[Adding a room parser|Adding-a-room-parser]]
 - Your language is missing or wrong: [[Translations]]
 
-If you post a screenshot in an issue, please read
+If you post a screenshot, log, hand history or capture in an issue, please read
 [[Screenshots and privacy|Screenshots-and-privacy]] first — a table window shows
-other people's screen names.
+other people's screen names. Every issue and feature request must also include
+the FPDB version concerned; use **Help → About** to copy it.

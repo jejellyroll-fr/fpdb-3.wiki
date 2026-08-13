@@ -23,22 +23,30 @@ attached to every
 [release](https://github.com/jejellyroll-fr/fpdb-3/releases/latest). They embed
 their own Python runtime, so there is nothing to install first.
 
-Each platform ships two of them:
+Source installations require Python 3.11 or newer. The current PyOxidizer 0.24
+configuration embeds CPython 3.10.14 because that PyOxidizer release cannot
+link CPython 3.11+; this is a property of the bundled binary, not the source
+installation minimum.
+
+Linux ships both PyOxidizer and PyInstaller builds. Windows ships PyInstaller
+for normal use; its PyOxidizer path is not supported. macOS ships only the
+PyOxidizer Apple Silicon application.
 
 | Build | What it is |
 |---|---|
-| `fpdb-pyoxidizer-*` | A single embedded interpreter. The smaller download. |
-| `fpdb-pyinstaller-*` | A directory distribution. |
+| `fpdb-pyoxidizer-*` | A single embedded interpreter, on Linux and macOS. |
+| `fpdb-pyinstaller-*` | A directory distribution, on Linux and Windows. |
 
 > **On Windows, take the PyInstaller build.** The PyOxidizer one does not
 > currently run.
 
 ### macOS: getting past Gatekeeper
 
-The macOS builds ship an ad-hoc signed `fpdb.app`, which Gatekeeper assesses as
-a unit — but they are **not** signed with a Developer ID and **not** notarized,
-so a download through a browser arrives quarantined and will be refused. Move the
-bundle out of `~/Downloads` and clear the attribute:
+When release signing secrets are configured, the macOS build is Developer ID
+signed and notarized. Without them, the workflow publishes an explicit ad-hoc
+fallback. For an ad-hoc or non-notarized build, Gatekeeper assesses `fpdb.app`
+as a unit, but a browser download arrives quarantined; move the bundle out of
+`~/Downloads` and clear the attribute:
 
 ```bash
 mv ~/Downloads/fpdb.app /Applications/
@@ -55,9 +63,13 @@ what each part of Gatekeeper is actually checking, is in
 ```bash
 git clone https://github.com/jejellyroll-fr/fpdb-3.git
 cd fpdb-3
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -e .[test]
 ```
+
+On Windows PowerShell, use `py -3 -m venv .venv` and
+`.venv\Scripts\Activate.ps1` instead.
 
 Or, considerably faster:
 

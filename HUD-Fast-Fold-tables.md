@@ -1,6 +1,6 @@
 # HUD — Fast-Fold tables
 
-*New in 3.6.0.*
+*Introduced in 3.6.0; reliability hardening in 3.7.0.*
 
 Fast-Fold is the format where folding moves you to a new table instead of ending
 your hand: Winamax **Go Fast**, **Escape** and **Hold-Up**, PokerStars **Zoom**,
@@ -40,7 +40,7 @@ do.
 |---|---|
 | **Room** | Winamax, today. The engine recognises Go Fast, Hold-Up, Escape, Splash, Zoom and Rush table titles, but only the Winamax log reader is implemented. |
 | **The client must be running** | The engine tails the Winamax application log. No client, no log, no Fast-Fold HUD. |
-| **macOS** | Accessibility permission for fpdb. This is what lets it read seats off the window. |
+| **macOS** | Screen Recording, Accessibility and, when the System Events fallback is used, Automation. See [[macOS permissions and Gatekeeper|macOS-permissions-and-Gatekeeper]]. |
 | **Windows, Linux** | Works, with a caveat — see below. |
 
 ### Where the log lives
@@ -72,7 +72,9 @@ players are laid out clockwise from the hero rather than at the exact chairs the
 client drew them in.
 
 If your Fast-Fold blocks sit slightly off their players on Windows or Linux, that
-is why, and it is not a misconfiguration.
+is why, and it is not a misconfiguration. In 3.7.0 the lifecycle also prevents
+duplicate renderers, removes stale overlays, and reports the process holding the
+HUD lock.
 
 ## Setting it up
 

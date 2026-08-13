@@ -26,17 +26,17 @@ by a seeded generator and imported into a database of its own, with its own
 configuration file.
 
 ```bash
-python tools/make_demo_db.py
-python fpdb_3_legacy/fpdb.pyw -c ~/fpdb-demo/HUD_config.xml
+uv run python tools/make_demo_db.py
+uv run python fpdb_3_legacy/fpdb.pyw -c ~/fpdb-demo/HUD_config.xml
 ```
 
 Everything on screen from that point on is invented, so every fpdb window can be
 captured as-is. Options:
 
 ```bash
-python tools/make_demo_db.py --hands 5000 --out /tmp/shots
-python tools/make_demo_db.py --seed 1234        # a different set of hands
-python tools/make_demo_db.py --generate-only    # write the histories, do not import
+uv run python tools/make_demo_db.py --hands 5000 --out /tmp/shots
+uv run python tools/make_demo_db.py --seed 1234        # a different set of hands
+uv run python tools/make_demo_db.py --generate-only    # write the histories, do not import
 ```
 
 Some things worth knowing about the generated data:
@@ -66,7 +66,7 @@ There is no way around this one: the table window belongs to the poker client,
 and the client draws real names. Capture, then paint them out.
 
 ```bash
-python tools/anonymize_screenshot.py table.png -o table-wiki.png \
+uv run python tools/anonymize_screenshot.py table.png -o table-wiki.png \
     --box 120,340,180,22 --box 410,190,180,22
 ```
 
@@ -119,6 +119,16 @@ A screen name is not the only thing that leaks. Before publishing any capture:
 
 For logs pasted as text rather than captured as an image, the same list applies
 and no tool will help — read the paste.
+
+## Issue and feature-request requirement
+
+Every bug report and feature request must state the FPDB version concerned.
+Copy it from *Help → About*, or provide the exact release tag or commit. The
+GitHub forms reject an empty version field so the report has a usable baseline.
+
+Raw `.raw`, `.pcap`, hand-history files and unfiltered logs are not safe to
+publish just because a game was captured. Publish only the smallest reviewed
+normalized or summary output, and anonymize screenshots before uploading them.
 
 ## For contributors
 
