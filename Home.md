@@ -9,6 +9,9 @@ everything on your machine: there is no account, no upload, and no server.
 
 **Current release: 3.7.0** — see [[Release notes 3.7.0|Release-notes-3.7.0]].
 
+See [[Credits]] for the project history and contributors from the original
+FPDB project through the Python 3 continuation.
+
 ![fpdb ring-player dashboard in the dark theme](Images/ring-player-stats.png)
 
 ## Start here
