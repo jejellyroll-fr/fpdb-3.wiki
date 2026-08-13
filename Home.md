@@ -20,6 +20,8 @@ FPDB project through the Python 3 continuation.
 |---|---|
 | Install it, from a binary or from source | [[Installation]] |
 | Get your first hands imported and read your first stats | [[Quickstart]] |
+| Read what is new in 3.7.0 | [[Release notes 3.7.0|Release-notes-3.7.0]] |
+| See the project history and contributors | [[Credits]] |
 | Know whether your room is supported | [[Compatibility online Rooms\|Compatibility-online-Rooms]] |
 | Get the HUD onto your tables | [[HUD — installation and first run\|HUD-installation-and-first-run]] |
 | Move off SQLite to PostgreSQL or MySQL | [[Databases]] |

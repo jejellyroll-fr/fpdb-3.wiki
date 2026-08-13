@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Quickstart]]
 - [[Databases]]
+- [[Release notes 3.7.0|Release-notes-3.7.0]]
 - [[Release notes 3.6.0|Release-notes-3.6.0]]
 
 ### Rooms
@@ -12,6 +13,7 @@
 
 ### HUD
 
+- [[HUD overview|HUD]]
 - [[HUD — installation and first run|HUD-installation-and-first-run]]
 - [[HUD — configuration from the GUI|HUD-configuration-from-the-GUI]]
 - [[HUD — Fast-Fold tables|HUD-Fast-Fold-tables]]
@@ -29,11 +31,18 @@
 ### Platforms
 
 - [[Linux, X11 and Wayland|FPDB‐3-and-Different-Linux-Distributions,-X11-or-Wayland-Support-and-different-desktop-environment-(WIP)]]
+- [[macOS permissions and Gatekeeper|macOS-permissions-and-Gatekeeper]]
 
 ### Contributing
 
+- [[Credits]]
 - [[Branches and releases|How-to-contribute:-a-Gitflow‐inspired-struture]]
 - [[Architecture]]
 - [[Adding a room parser|Adding-a-room-parser]]
 - [[Translations]]
 - [[Screenshots and privacy|Screenshots-and-privacy]]
+
+### Support
+
+- [GitHub issues](https://github.com/jejellyroll-fr/fpdb-3/issues)
+- [FPDB Discord](https://discord.gg/XTA3kdKKG)
