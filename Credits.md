@@ -38,4 +38,8 @@ whose names were not recorded.
 
 - MegaphoneJon — Python 3 adaptation lineage.
 - ChazDazzle — Python 3 adaptation and ongoing project contributions.
+- Bruno Duyé / `brunetton` — parser, HUD, logging and quality improvements.
+- Carl Gherardi — continued contributions to the Python 3 repository.
+- Samuele Fiorin / `sf-87` — parser fixes, tournament statistics, GUI
+  improvements and cleanup.
 - jejellyroll-fr — current fpdb-3 maintenance, releases and documentation.
