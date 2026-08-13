@@ -38,7 +38,7 @@ whose names were not recorded.
 
 - MegaphoneJon — Python 3 adaptation lineage.
 - ChazDazzle — Python 3 adaptation and ongoing project contributions.
-- Bruno Duyé (`brunetton`), Carl Gherardi and Samuele Fiorin (`sf-87`) —
+- Bruno Duyé (`brunetton`), Carl Gherardi (`Worros`) and Samuele Fiorin (`sf-87`) —
   special thanks for their contributions, encouragement and support, which
   helped keep FPDB-3 moving forward.
 - jejellyroll-fr — current fpdb-3 maintenance, releases and documentation.
