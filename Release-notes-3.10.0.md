@@ -23,6 +23,8 @@ takes the minor number rather than a patch.
 
 ## Importing from other trackers and formats
 
+![The tracker migration wizard](Images/tracker-migration.png)
+
 - Import hands from PokerTracker 4 and Holdem Manager 3 through a wizard, and
   read what PT4's Export Hands writes today. **Experimental**: the acceptance
   run against 10k-hand exports compared with the source tracker (#616) has not
@@ -35,6 +37,10 @@ takes the minor number rather than a patch.
   machinery.
 
 ## Research, study and analytics
+
+![Every decision by situation in the Research Browser](Images/research-frequencies.png)
+
+See [[Research and study|Research-and-study]] for the screens in pictures.
 
 - Add the Research Browser: filters, results and drill-down on one screen,
   hero-vs-field comparison, biggest differences against the field, sizing,
@@ -94,6 +100,8 @@ takes the minor number rather than a patch.
   macOS refuses to auto-import a watched folder.
 
 ## Internationalisation
+
+![View → Language, with each catalogue's completion](Images/language-menu.png)
 
 - Complete the French catalogue, merge every catalogue with the source, and
   offer the other thirteen locales as fuzzy translations.

@@ -59,18 +59,25 @@ leak detector, and a player profiler.
 $EV and bubble factor, an ICM-adjusted line in the tournament graph, and
 knockout bounties priced in the replayer, the reports and the HUD.
 
-**Research and study.** Since 3.10.0: the Research Browser compares you with the
-field spot by spot, down to the hands behind each number, and the Study Explorer
-works through NLHE 6-max, PLO and MTT study packs. Hands can be exported for a
-solver review or sent to PreflopAdvisor.
+**Research and study.** Since 3.10.0, every decision is stored with the
+situation it was taken in, and two screens query it: the Research Browser compares
+you with the field situation by situation, down to the hands behind each number,
+and the Study Explorer works through NLHE 6-max, PLO and MTT study packs. Hands
+can be exported for a solver review or sent to PreflopAdvisor. See
+[[Research and study|Research-and-study]].
+
+![Every decision by situation in the Research Browser](Images/research-frequencies.png)
 
 **Coming from another tracker.** Since 3.10.0, a wizard imports hands exported
 from PokerTracker 4 and Holdem Manager 3, and a PT4 HUD layout becomes an fpdb
-HUD package. It is still experimental.
+HUD package. It is still experimental. See
+[[Packs, and moving from another tracker|Packs-and-moving-from-another-tracker]].
 
 **Packs.** *Tools ▸ Get packs* installs HUD packages and stat packs from the
 [fpdb-3-packs](https://github.com/jejellyroll-fr/fpdb-3-packs) gallery, and you
 can share your own.
+
+![Tools ▸ Get packs](Images/pack-gallery.png)
 
 **Auto Notes.** A rule engine that writes player notes for you, with a visual
 workbench for building the rules.
@@ -78,8 +85,9 @@ workbench for building the rules.
 **Your data.** SQLite by default, PostgreSQL and MySQL/MariaDB supported, all
 three selectable from the GUI, with a migration engine to move between them.
 
-**Your language.** 14 locale catalogues ship with the application; switch at
-runtime from *View → Language*.
+**Your language.** 14 locale catalogues ship with the application, and
+*View → Language* shows how much of each is translated. French is complete;
+[[help translate|Translations]] the others.
 
 ## Related projects
 

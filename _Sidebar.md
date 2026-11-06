@@ -24,6 +24,8 @@
 
 ### Analysis
 
+- [[Research and study|Research-and-study]]
+- [[Packs and moving from another tracker|Packs-and-moving-from-another-tracker]]
 - [[Hand Replayer|Hand-Replayer]]
 - [[Auto Notes|Auto-Notes]]
 - [[Reports and graphs|Reports-and-graphs]]

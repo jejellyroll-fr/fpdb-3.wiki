@@ -1,9 +1,13 @@
 # Translations
 
-fpdb ships **14 locale catalogues**. Switch at runtime from *View → Language* —
-no restart, and the choice persists.
+fpdb ships **14 locale catalogues**. Choose one from *View → Language*; the
+choice is saved and takes effect when fpdb next starts.
 
-![Localized report labels in fpdb's dark theme](Images/ring-player-stats.png)
+The menu shows how much of each language is translated. French is complete; the
+others are partly translated, and the untranslated parts show in English. This
+is where help is most welcome.
+
+![View → Language, with each catalogue's completion](Images/language-menu.png)
 
 | | | | |
 |---|---|---|---|
