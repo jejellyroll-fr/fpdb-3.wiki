@@ -58,12 +58,11 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | **Winamax** | Winamax | ✅ | ⚠️ | ❓ | ✅ | Floop not supported. [Details](#winamax) |
 | **PokerStars** .fr / .es / .pt | PokerStars | ✅ | ✅ | ❓ | ✅ | [Details](#pokerstars) |
 | **bet365** (since July 2026) | iPoker | ⚠️ | ❓ | ❓ | ⚠️ | Windows only. PLO cash verified. [Details](#bet365) |
-| **PMU PLAY** (since 2025) | iPoker | ❓ | ❓ | ❓ | ❓ | |
+| **PMU PLAY** (since 2025) | iPoker | ⚠️ | ❓ | ❓ | ⚠️ | PLO cash verified. [Details](#pmu-play) |
 | **partypoker.fr / bwin.fr** (since Sept 2025) | iPoker | ❓ | ❓ | ❓ | ❓ | |
-| **Betclic** — current client | Betclic (in-house) | ❓ | ❓ | ❓ | 🚫 | Live stats removed by the room ¹ |
+| **Betclic** — current client | Betclic (in-house) | ⚠️ | ❓ | ❓ | 🚫 | PLO cash verified; read by the iPoker converter ¹. [Details](#betclic) |
 | **Betclic** — archives up to Dec 2024 | iPoker | ✅ | ✅ | ✅ | — | Old files still import |
-| **Unibet.fr** | Relax Gaming | ❌ | ❌ | ❌ | 🚫 | No readable hand history ² |
-| **Unibet** — archives (former client) | Unibet | 🧪 | 🧪 | 🧪 | — | |
+| **Unibet.fr** | Relax Gaming | ⚠️ | ❓ | ❓ | 🚫 | PLO cash import verified ². [Details](#unibetfr) |
 | ~~Parions Sport Poker~~ | — | — | — | — | — | Closed March 2026; old files import as iPoker |
 
 ### International (.com)
@@ -105,7 +104,6 @@ is [[Adding a room parser|Adding-a-room-parser]].
 | Room | Notes |
 |---|---|
 | **WPT Global** | Third-party software banned at the tables anyway 🚫 |
-| **Unibet.fr** | Relax Gaming writes no readable hand history ² |
 | People's Poker (Microgame, Italy) · Pokerdom · IDNPoker · Kraken Poker · Blockchain Poker · NoLimitCoin Poker · PokerMIRA · Pokio · Wwin · GamblerGames · Grand Poker · First Fidelity · Aconcagua Poker | No converter |
 
 ### Closed rooms (archives only)
@@ -191,6 +189,48 @@ PLO cash was verified against real hand histories on 6 November 2026. fpdb's
 iPoker converter carries a bet365 skin, so the other formats are expected to
 work.
 
+### PMU PLAY
+
+France, Spain — on iPoker since 2025.
+
+| Game | Format | Import | HUD |
+|---|---|:---:|:---:|
+| Cash | Pot-Limit Omaha | ✅ | ✅ |
+| Cash | Hold'em | ❓ | ❓ |
+| SNG | Twister | ❓ | ❓ |
+| MTT | Deepstack | ❓ | ❓ |
+
+PLO cash was verified on 6 November 2026 (operating system not recorded).
+
+### Betclic
+
+France — current client, in-house since December 2024.
+
+| Game | Format | Import | HUD |
+|---|---|:---:|:---:|
+| Cash | Pot-Limit Omaha | ✅ | 🚫 |
+| Cash | Hold'em | ❓ | 🚫 |
+| SNG | Sit & Go | ❓ | 🚫 |
+| MTT | Classic | ❓ | 🚫 |
+
+PLO cash import was verified on 6 November 2026 (operating system not
+recorded). The room forbids live statistics, so the HUD was not tried.
+
+### Unibet.fr
+
+France — on Relax Gaming since March 2026.
+
+| Game | Format | Import | HUD |
+|---|---|:---:|:---:|
+| Cash | Pot-Limit Omaha | ✅ | 🚫 |
+| Cash | Hold'em | ❓ | 🚫 |
+| SNG | HexaPro | ❓ | 🚫 |
+| MTT | Bounty | ❓ | 🚫 |
+
+PLO cash import was verified on 6 November 2026 (operating system not
+recorded). The room forbids software that analyses opponents, so the HUD was
+not tried; import for your own review is what works here.
+
 ### Betclic — archives up to December 2024
 
 France, Spain, Portugal — files written while Betclic was on iPoker.
@@ -216,14 +256,15 @@ France, Spain, Portugal — files written while Betclic was on iPoker.
 ## Notes
 
 ¹ **Betclic** left iPoker in December 2024 for a client written in-house.
-fpdb ships an iPoker skin for Betclic, which is what read the old client, but
-nobody has reported yet what the new client writes. Betclic also removed
-real-time statistics from its tables.
+Its hand histories are still read by fpdb's iPoker converter, through the
+Betclic skin it ships: PLO cash from the current client was verified on
+6 November 2026. Betclic removed real-time statistics from its tables, so the
+HUD stays forbidden.
 
-² **Unibet.fr** runs on FDJ United's Relax Gaming platform, which writes no
-hand history fpdb can read, and its rules forbid software that compiles and
-analyses opponents' data. Files from Unibet's former client still import with
-the Unibet converter.
+² **Unibet.fr** runs on FDJ United's Relax Gaming platform. fpdb's Unibet
+converter reads its hand histories — PLO cash was verified on 6 November 2026
+— and still reads files from Unibet's former client. The room's rules forbid
+software that compiles and analyses opponents' data, so the HUD is 🚫.
 
 ³ **GGPoker** tightened its policy in October 2026, after a security incident:
 PokerTracker 4, Holdem Manager 3, Jurojin and any other third-party poker
