@@ -48,26 +48,46 @@ which is only discovered later, in a bug report.
 
 ### 2. Prepare the branch
 
-Cut `release/x.y.z` from `development`, commit the bump (`chore(release):
-prepare x.y.z`), and merge into `main` once it is verified. Keep `main` and
-`development` in sync afterwards — the release commit has to exist on both.
+Cut `release/x.y.z` from `development` with the version bump and
+`docs/RELEASE_NOTES_x.y.z.md`, and merge it into `development` through a pull
+request. Then merge `development` into `main` with `--no-ff`, check that both
+branches now hold the same tree, and push `main`:
+
+```sh
+git checkout main && git reset --hard origin/main
+git merge --no-ff origin/development -m "Merge branch 'development' into main for release x.y.z"
+git rev-parse origin/development^{tree} HEAD^{tree}   # must print the same hash twice
+git push origin main
+```
+
+`main` only moves when a release is cut, so it always points at the released version.
 
 ### 3. Tag and publish
 
 Tags are **`v`-prefixed**: `v3.6.0`, not `3.6.0`.
 
-Publishing the GitHub release is what builds the binaries. CI runs on
-`release: published`, builds PyInstaller and PyOxidizer distributions for Linux
-x64, macOS ARM64 and Windows x64, and uploads them to the release with
-`gh release upload --clobber`.
+**Pushing the tag is what cuts the release** (since 3.10.0):
 
-So: **create the release as a draft, then publish it.** Nothing is attached until
-the publish event fires.
+```sh
+git tag -a vx.y.z -m "FPDB x.y.z" origin/main
+git push origin vx.y.z
+```
+
+CI then drafts the GitHub release, titled "FPDB x.y.z", with
+`docs/RELEASE_NOTES_x.y.z.md` as its text. It builds the five archives
+(PyInstaller for Linux x64 and Windows x64, PyOxidizer for Linux x64, Windows
+x64 and macOS ARM64) and attaches them. It publishes the release once the builds
+and the tests pass. If anything fails, the release stays a draft. A version with
+a hyphen (`v3.11.0-rc1`) becomes a prerelease.
+
+Tag the commit on `main`, after the merge: CI runs the workflow as it is at the
+tagged commit. `gh workflow run CI --ref vx.y.z` rebuilds a tag's archives.
 
 ### 4. Write the release notes
 
-Add a wiki page for the version, following
-[[Release notes 3.6.0|Release-notes-3.6.0]], and update:
+`docs/RELEASE_NOTES_x.y.z.md` must exist before the tag is pushed: it becomes the
+GitHub release text. Then add a wiki page for the version, following
+[[Release notes 3.10.0|Release-notes-3.10.0]], and update:
 
 - the version stated on [[Home]],
 - any row in [[Compatibility online Rooms|Compatibility-online-Rooms]] the
@@ -78,7 +98,8 @@ Add a wiki page for the version, following
 ## What CI checks
 
 `.github/workflows/ci.yml` runs on pushes and pull requests to `bigbang`, `main`
-and `development`, on published releases, and on demand.
+and `development`, on pull requests to `feature/**`, `fix/**` and `release/**`,
+on version tags, and on demand.
 
 | Job | Checks |
 |---|---|
@@ -88,7 +109,8 @@ and `development`, on published releases, and on demand.
 | `coverage` | Coverage against the tracked floors — it may rise, it may not fall |
 | `database-integration` | The PostgreSQL and MySQL backends, not just SQLite |
 | `interposer` | |
-| `build`, `build-pyoxidizer` | The distributions, on all three platforms |
+| `release`, `publish-release` | On a version tag: draft the GitHub release, then publish it |
+| `build`, `build-pyoxidizer` | The distributions, on all three platforms — for a version tag or on demand only |
 
 Coverage is a **ratchet**: floors are recorded in `coverage-baseline.json` and
 re-seeded with `--update` only when a change genuinely raises them. An entry

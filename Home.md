@@ -7,7 +7,8 @@ reports, graphs and a hand replayer afterwards.
 It is free software (AGPL v3), it runs on Linux, macOS and Windows, and it keeps
 everything on your machine: there is no account, no upload, and no server.
 
-**Current release: 3.7.0** — see [[Release notes 3.7.0|Release-notes-3.7.0]].
+**Current release: 3.10.0** — see [[Release notes 3.10.0|Release-notes-3.10.0]], and download it from
+the [latest release](https://github.com/jejellyroll-fr/fpdb-3/releases/latest).
 
 See [[Credits]] for the project history and contributors from the original
 FPDB project through the Python 3 continuation.
@@ -20,7 +21,8 @@ FPDB project through the Python 3 continuation.
 |---|---|
 | Install it, from a binary or from source | [[Installation]] |
 | Get your first hands imported and read your first stats | [[Quickstart]] |
-| Read what is new in 3.7.0 | [[Release notes 3.7.0|Release-notes-3.7.0]] |
+| Read what is new in 3.10.0 | [[Release notes 3.10.0|Release-notes-3.10.0]] |
+| Move over from PokerTracker 4 or Holdem Manager 3 | *Import ▸ From Another Tracker…* (experimental) |
 | See the project history and contributors | [[Credits]] |
 | Know whether your room is supported | [[Compatibility online Rooms\|Compatibility-online-Rooms]] |
 | Get the HUD onto your tables | [[HUD — installation and first run\|HUD-installation-and-first-run]] |
@@ -53,6 +55,23 @@ requests the missing grants. See [[macOS permissions and Gatekeeper|macOS-permis
 cash and tournament graphs, a hand replayer with equity and pot-odds readouts, a
 leak detector, and a player profiler.
 
+**Tournaments and ICM.** Since 3.10.0: payout structures, ICM equities, all-in
+$EV and bubble factor, an ICM-adjusted line in the tournament graph, and
+knockout bounties priced in the replayer, the reports and the HUD.
+
+**Research and study.** Since 3.10.0: the Research Browser compares you with the
+field spot by spot, down to the hands behind each number, and the Study Explorer
+works through NLHE 6-max, PLO and MTT study packs. Hands can be exported for a
+solver review or sent to PreflopAdvisor.
+
+**Coming from another tracker.** Since 3.10.0, a wizard imports hands exported
+from PokerTracker 4 and Holdem Manager 3, and a PT4 HUD layout becomes an fpdb
+HUD package. It is still experimental.
+
+**Packs.** *Tools ▸ Get packs* installs HUD packages and stat packs from the
+[fpdb-3-packs](https://github.com/jejellyroll-fr/fpdb-3-packs) gallery, and you
+can share your own.
+
 **Auto Notes.** A rule engine that writes player notes for you, with a visual
 workbench for building the rules.
 
@@ -61,6 +80,14 @@ three selectable from the GUI, with a migration engine to move between them.
 
 **Your language.** 14 locale catalogues ship with the application; switch at
 runtime from *View → Language*.
+
+## Related projects
+
+- [poker-eval](https://github.com/jejellyroll-fr/poker-eval) — the C hand evaluator behind fpdb's equity calculations.
+- [PreflopAdvisor](https://github.com/jejellyroll-fr/PreflopAdvisor) — PLO and PLO8 Monker preflop simulations; fpdb sends replayed hands to it for a solver review.
+- [fpdb-3-packs](https://github.com/jejellyroll-fr/fpdb-3-packs) — the HUD package and stat pack gallery.
+- [PokerKit](https://github.com/uoftcprg/pokerkit) — defines the PHH hand-history format fpdb imports.
+- [FPDB on SourceForge](https://sourceforge.net/projects/fpdb/) — the original Free Poker Database.
 
 ## Getting help, and helping
 

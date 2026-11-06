@@ -22,7 +22,7 @@ Automation; macOS does not apply those grants to an already-running process.
 ## Signed and ad-hoc builds
 
 When the release secrets are configured, a GitHub Release macOS build is signed
-with a stable Developer ID identity, hardened, notarized and stapled. The 3.7.0
+with a stable Developer ID identity, hardened, notarized and stapled. The release
 workflow also has an explicit ad-hoc fallback when `MACOS_SIGNING_IDENTITY` is
 not provisioned. That fallback is suitable for testing one exact build, but its
 privacy identity changes between builds and it may be quarantined by Gatekeeper.

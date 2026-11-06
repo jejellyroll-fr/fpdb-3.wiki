@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Quickstart]]
 - [[Databases]]
+- [[Release notes 3.10.0|Release-notes-3.10.0]]
 - [[Release notes 3.7.0|Release-notes-3.7.0]]
 - [[Release notes 3.6.0|Release-notes-3.6.0]]
 
@@ -41,6 +42,13 @@
 - [[Adding a room parser|Adding-a-room-parser]]
 - [[Translations]]
 - [[Screenshots and privacy|Screenshots-and-privacy]]
+
+### Related projects
+
+- [poker-eval](https://github.com/jejellyroll-fr/poker-eval)
+- [PreflopAdvisor](https://github.com/jejellyroll-fr/PreflopAdvisor)
+- [fpdb-3-packs](https://github.com/jejellyroll-fr/fpdb-3-packs)
+- [PokerKit](https://github.com/uoftcprg/pokerkit)
 
 ### Support
 

@@ -43,6 +43,13 @@ whose names were not recorded.
   helped keep FPDB-3 moving forward.
 - jejellyroll-fr — current fpdb-3 maintenance, releases and documentation.
 
+## Recent contributors
+
+- GabMar — PokerStars.it tournament tables (3.10.0).
+- ksoeze (Johann) — iPoker 5-card Omaha sessions and run-it-twice hands (3.10.0).
+- Rosty2122, Aldarhon, iksmirp (Two Plus Two forum) and primski (Discord) —
+  bug reports fixed in 3.10.0.
+
 Thanks also to all FPDB users for their kind feedback, testing, bug reports,
 feature ideas and encouraging messages.
 
