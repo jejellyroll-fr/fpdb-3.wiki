@@ -4,6 +4,10 @@ Can fpdb read your room, and may you run a HUD there? Find it in the tables
 below: one line per room, one icon per kind of game. The sections after them
 give the detail for the rooms someone has actually tested.
 
+Old hand histories from a room that has since changed network or closed:
+which network wrote them, and so which converter reads them, is on
+[[Poker networks and room history|Poker-networks-and-room-history]].
+
 For the test tier of each converter in the code (golden-covered, legacy,
 disabled), see
 [PARSER_SUPPORT.md](https://github.com/jejellyroll-fr/fpdb-3/blob/development/PARSER_SUPPORT.md).
@@ -106,7 +110,8 @@ looked at — is in the [room directory](#room-directory-by-market) below.
 
 These rooms or networks are gone. Where fpdb has a converter, it is kept so
 that old hand histories still import; it makes no claim about any current
-format.
+format. The full list, with every network a room went through and archive
+links, is on [[Poker networks and room history|Poker-networks-and-room-history]].
 
 | Room | Converter | What happened |
 |---|:---:|---|
@@ -482,6 +487,9 @@ move are still read by the converter of the network they were written on.
 
 The FR/ES/PT shared pool is no longer market-wide: Winamax, PokerStars and the
 iPoker rooms cross borders, Betclic and Unibet do not.
+
+The French rooms of 2010 – 2016 (Everest, Titan, PKR, Partouche, MyPok,
+EuroPoker…) are on [Poker networks and room history](Poker-networks-and-room-history#france-2010--2026).
 
 </details>
 
