@@ -93,10 +93,10 @@ and the iPoker rooms cross borders, Betclic and Unibet do not.
 |                  | Spain   | *(since Sept* |           | Omaha                  | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         | *2025)*       | SNG       | Twister                | ?       | ?     | ?     | ?      | ?   | ✘      |
 |                  |         |               | MTT       | Deepstack              | ?       | ?     | ?     | ?      | ?   | ✘      |
-| bet365           | France  | iPoker        | CG        | Hold'em                | ?       | —³    | ?     | ?      | ?   | ✘      |
-|                  | Spain   | *(since July* |           | Omaha                  | ?       | —³    | ?     | ?      | ?   | ✘      |
-|                  |         | *2026)*       | SNG       | Twister                | ?       | —³    | ?     | ?      | ?   | ✘      |
-|                  |         |               | MTT       | Multi-table Tournament | ?       | —³    | ?     | ?      | ?   | ✘      |
+| bet365           | France  | iPoker        | CG        | Hold'em                | ?       | —³    | —³    | ?      | ?   | ✘      |
+|                  | Spain   | *(since July* |           | Omaha                  | OK      | —³    | —³    | OK     | OK  | ✔      |
+|                  |         | *2026)*       | SNG       | Twister                | ?       | —³    | —³    | ?      | ?   | ✘      |
+|                  |         |               | MTT       | Multi-table Tournament | ?       | —³    | —³    | ?      | ?   | ✘      |
 | Unibet           | France  | Relax Gaming⁴ | CG        | Hold'em                | KO      | KO    | KO    | KO     | KO  | ✔      |
 |                  |         |               |           | Omaha                  | KO      | KO    | KO    | KO     | KO  | ✔      |
 |                  |         |               | SNG       | HexaPro                | KO      | KO    | KO    | KO     | KO  | ✔      |
@@ -118,10 +118,12 @@ an iPoker skin for Betclic and it is the one that read the old client, but nobod
 has reported yet what the new one writes, so the current rows are back to `?`.
 The `OK` marks below them describe the iPoker-era files, which still import.
 
-³ bet365 ships no macOS client for its French room at the moment — Windows and
-mobile only — so there is no macOS row to verify. Everything else about the room
-is untested: it opened on 2 July 2026 and fpdb's iPoker converter already carries
-a bet365 skin, but no one has confirmed it against a real hand history.
+³ bet365 ships no macOS or Linux client for its French room at the moment —
+Windows and mobile only — so there is no macOS or Linux cell to verify.
+Pot-Limit Omaha cash on Windows was verified against real hand histories on
+6 November 2026 (see the Omaha row); the other formats are still unconfirmed.
+The room opened on 2 July 2026 and fpdb's iPoker converter already carries a
+bet365 skin.
 
 ⁴ FDJ United runs Unibet.fr on the Relax Gaming platform, and moved the former
 Parions Sport en Ligne players onto it in March 2026. Relax writes no hand
