@@ -27,6 +27,7 @@ poker press on that date.
 | 🚫 | **HUD forbidden** — the room's own rules ban third-party HUDs, or its tables are anonymous |
 | ❌ | **Not supported** — fpdb has no converter, or the room writes no hand history |
 | ⛔ | **Disabled** — the code exists but is switched off in fpdb |
+| ⬜ | **Unknown** — we have not identified the software the room runs, so nobody can say yet |
 | — | Not offered by the room |
 
 **Windows, macOS, Linux.** fpdb reads hand-history *files*, so import behaves
@@ -78,7 +79,7 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | **Svenska Spel** | iPoker | ❓ | ❓ | ❓ | ❓ | On iPoker since 2023 (Sweden only) |
 | **ACR**, Black Chip, Ya Poker, True Poker | Winning Poker Network | 🧪 | 🧪 | 🧪 | ❓ | HUDs allowed for now; a ban is under review ⁵ |
 | **BetOnline**, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ❓ | ❓ | Converter written for the old BetOnline client ⁶ |
-| **Ignition / Bovada / Bodog** | Bovada / PaiWangLuo | 🧪 | — | — | 🚫 | Anonymous tables; cash only in the converter |
+| **Ignition / Bovada / Ozoon** (ex-Bodog) | PaiWangLuo | 🧪 | — | — | 🚫 | Anonymous tables; cash only in the converter. Bodog became Ozoon in February 2026 |
 | **Kings Club Pkr** | Kings Club | 🧪 | 🧪 | 🧪 | ❓ | Unlicensed US site, browser client |
 
 ### Crypto
@@ -93,18 +94,13 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
 | **PokerStars.it** | PokerStars | ❓ | ⚠️ | ❓ | ⚠️ | Classic SNG verified on Windows. [Details](#pokerstarsit) |
-| **SNAI Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | Moved to the PokerStars network on 2 May 2026 |
-| **iPoker.it** skins | iPoker.it | ❓ | ❓ | ❓ | ❓ | |
+| **Sisal Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since December 2024 |
+| **SNAI Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since 2 May 2026 |
+| **iPoker Italy** skins | iPoker | ❓ | ❓ | ❓ | ❓ | Lottomatica, Goldbet, Planetwin365, Eurobet, Gioco Digitale, bwin.it, AdmiralBet, bet365.it |
+| **People's Poker** | Microgame | ❌ | ❌ | ❌ | — | No converter |
 
-### Open rooms fpdb cannot read
-
-fpdb has **no converter** for these rooms. If you want one of them, the way in
-is [[Adding a room parser|Adding-a-room-parser]].
-
-| Room | Notes |
-|---|---|
-| **WPT Global** | Third-party software banned at the tables anyway 🚫 |
-| People's Poker (Microgame, Italy) · Pokerdom · IDNPoker · Kraken Poker · Blockchain Poker · NoLimitCoin Poker · PokerMIRA · Pokio · Wwin · GamblerGames · Grand Poker · First Fidelity · Aconcagua Poker | No converter |
+Every other room — the ones fpdb cannot read yet, and the ones nobody has
+looked at — is in the [room directory](#room-directory-by-market) below.
 
 ### Closed rooms (archives only)
 
@@ -115,7 +111,10 @@ format.
 | Room | Converter | What happened |
 |---|:---:|---|
 | **Cake** | 🧪 | Network sold to Lock Poker in 2012, rebranded Revolution, closed by 2019 |
-| Absolute · Boss · Enet · Entraction · Everest · Everleaf · Full Tilt · Merge · Microgaming · OnGame · PKR | ✔ legacy | Networks closed or absorbed |
+| **Horizon** (Everygame, Juicy Stakes) | ✘ | Network closed on 30 November 2025 |
+| **Microgaming** (MPN) | ✔ legacy | Network closed in May 2020 |
+| **OnGame** | ✔ legacy | Network closed in 2016 |
+| Absolute · Boss · Enet · Entraction · Everest · Everleaf · Full Tilt · Merge · PKR | ✔ legacy | Networks closed or absorbed |
 | Betfair — old client | ✔ legacy | Betfair now deals on iPoker (see the iPoker row) |
 | **PokerBaazi**, **Adda52**, **Spartan Poker**, **9stacks** and other Indian rooms | ✘ | Real-money poker shut down when India banned online money games in August 2025 |
 | **Betcoin Poker** | ✘ | Poker room closed on 25 December 2017 |
@@ -123,6 +122,176 @@ format.
 
 fpdb also imports **PokerTracker 4 exports** (Everest, iPoker, Merge and
 Microgaming hands) — see [[Packs and moving from another tracker|Packs-and-moving-from-another-tracker]].
+
+---
+
+## Room directory by market
+
+Every room we could find that deals real-money poker today, grouped by the
+market it is licensed for, with the network it runs on. The *fpdb* column says
+whether fpdb can read its hand histories, with the same icons as above; most
+rooms here are ❓ or ⬜ because nobody has tried yet. Rooms already in the
+tables above are listed again so each market is complete.
+
+The network is what matters: a room deals the same software, and writes the
+same hand-history format, as the other rooms on its network. So a ❓ on a
+network that already has a ✅ elsewhere is a good bet.
+
+If you want a ❌ room supported, the way in is
+[[Adding a room parser|Adding-a-room-parser]].
+
+### International (.com)
+
+| Room | Network | fpdb | HUD | Notes |
+|---|---|:---:|:---:|---|
+| PokerStars .com | PokerStars | ✅ | ✅ | |
+| GGPoker .com / .eu, Natural8 (Asia), PokerOK (CIS), 7XL Poker (Israel), OlyBet (Baltics), GGPuke (China), PokerArabia (Lebanon), GGPoker.ph | GGNetwork | 🧪 | 🚫 | One shared pool, one format ³ |
+| RedStar, Betfair, Betsson, Betsafe, Guts, Champion Poker, William Hill, bet365, Sky Poker | iPoker | 🧪 | ❓ | |
+| Americas Cardroom (ACR), PokerKing, Black Chip Poker, Ya Poker, True Poker | Winning Poker Network | 🧪 | ❓ | ⁵ |
+| partypoker .com, bwin .com, Coral | partypoker | ❓ | 🚫 | ⁴ |
+| 888poker .com | 888 | 🧪 | ❓ | |
+| BetOnline, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ⁶ |
+| Ignition, Bovada, Ozoon (ex-Bodog, Canada), Bodog88 | PaiWangLuo | 🧪 | 🚫 | Anonymous tables |
+| Unibet .com | Relax Gaming | ❓ | 🚫 | Same platform as Unibet.fr |
+| WPT Global | WPT Global (own) | ❌ | 🚫 | Third-party software banned at the tables |
+| CoinPoker | CoinPoker (own) | ⛔ | 🚫 | |
+| SWC Poker | SWC (own) | ✅ | ✅ | |
+| Kings Club Pkr | Kings Club | 🧪 | ❓ | Unlicensed US site, browser client |
+| VBet, PNXBet | BetConstruct | ❌ | — | |
+| Pokerdom, RuPoker | Dom network | ❌ | — | Russia / CIS |
+| IDNPoker skins (Shenpoker, Pokerdee, Siampoker, …) | IDNPoker | ❌ | — | Asia |
+| UP Poker, VangPoker | UP Poker | ❌ | — | |
+| JackPoker | JackPoker (own) | ❌ | — | |
+| Stake Poker, 1Win Poker, RPTBET, HighStakes, PokerPlanets | ⬜ | ⬜ | — | Network not identified |
+| Kraken Poker, Blockchain Poker, NoLimitCoin, PokerMIRA, Pokio, Wwin, GamblerGames, Grand Poker, First Fidelity | ⬜ | ❌ | — | No converter; current status not checked |
+
+### Poker apps and clubs
+
+These run private clubs, mostly inside a mobile app; where hands can be
+exported at all, it goes through the app rather than files on disk. fpdb has no
+converter for any of them.
+
+| App | fpdb | Notes |
+|---|:---:|---|
+| ClubGG | ❌ | GGPoker's social app (US) |
+| PPPoker, PokerBros, Upoker, KKPoker, X-Poker | ❌ | |
+| TON Poker | ❌ | Runs inside Telegram |
+
+### United States — sweepstakes
+
+Legal in most states as sweepstakes rather than gambling; no converter.
+
+| Room | fpdb |
+|---|:---:|
+| Global Poker · ClubWPT Gold · Clubs Poker · Stake.us | ❌ |
+
+### United States — regulated states
+
+Each state is ring-fenced unless its rooms share players through the
+Multi-State Internet Gaming Agreement (MSIGA).
+
+| Room | States | Network | fpdb | Notes |
+|---|---|---|:---:|---|
+| PokerStars US, PokerStars on FanDuel | NJ, MI, PA | PokerStars | ❓ | Shared pool since April 2026 |
+| WSOP.com | NV, NJ, MI, PA | 888 software | ❓ | |
+| 888poker NJ | NJ | 888 software | ❓ | Shares players with WSOP.com |
+| BetMGM Poker, Borgata Poker, partypoker NJ | NJ, MI, PA | partypoker US | ❓ | |
+| DraftKings Poker | NJ, MI, PA | DraftKings (in-house) | ❌ | Shared pool since July 2026 |
+
+### Canada — Ontario
+
+Ontario rooms are ring-fenced: players there only meet other Ontario players.
+
+| Room | Network | fpdb |
+|---|---|:---:|
+| PokerStars Ontario | PokerStars | ❓ |
+| GGPoker.ca | GGNetwork | 🧪 (HUD 🚫) |
+| 888poker Ontario | 888 | ❓ |
+| BetMGM Poker Ontario | partypoker | ❓ |
+
+### France (ANJ)
+
+Shares its pool with Spain and Portugal on most rooms. Details in the
+[first table](#france-spain-portugal).
+
+| Room | Network | fpdb |
+|---|---|:---:|
+| Winamax, PokerStars.fr | own | ✅ |
+| Betclic | Betclic (in-house) | ⚠️ |
+| PMU PLAY, partypoker.fr, bwin.fr, bet365.fr | iPoker | ⚠️ / ❓ |
+| Unibet.fr | Relax Gaming | ⚠️ |
+
+### Spain (DGOJ)
+
+| Room | Network | fpdb | Notes |
+|---|---|:---:|---|
+| PokerStars.es | PokerStars | ✅ | Shared FR/ES/PT pool |
+| Winamax.es | Winamax | ✅ | Shares the French pool |
+| partypoker.es, bwin.es, bet365.es | iPoker | ❓ | |
+| 888poker.es | 888 | ❓ | |
+| Sportium, Betfair.es, Casino Barcelona, Aconcagua | ⬜ | ⬜ | Network not identified |
+
+### Portugal (SRIJ)
+
+| Room | Network | fpdb |
+|---|---|:---:|
+| PokerStars.pt | PokerStars | ✅ |
+| 888poker.pt | 888 | ❓ |
+| Betclic.pt | Betclic (in-house) | ❓ |
+
+### Italy (ADM)
+
+| Room | Network | fpdb | Notes |
+|---|---|:---:|---|
+| PokerStars.it | PokerStars | ⚠️ | |
+| Sisal | PokerStars | ❓ | Since December 2024 |
+| SNAI | PokerStars | ❓ | Since 2 May 2026 |
+| Lottomatica, Goldbet, Planetwin365 | iPoker | ❓ | Lottomatica group |
+| Eurobet, Gioco Digitale, bwin.it | iPoker | ❓ | Entain; left the old bwin/party network |
+| AdmiralBet, bet365.it, E-Play24 rooms | iPoker | ❓ | |
+| 888poker.it | 888 | ❓ | Ring-fenced 888 pool |
+| People's Poker and its skins | Microgame | ❌ | All-Italian network |
+
+### Germany (GGL)
+
+At most four tables at a time, by law.
+
+| Room | Network | fpdb |
+|---|---|:---:|
+| PokerStars.de | PokerStars | ❓ |
+| GGPoker.de | GGNetwork | 🧪 (HUD 🚫) |
+| partypoker.de, bwin.de | partypoker | ❓ |
+| 888poker.de | 888 | ❓ |
+
+### Netherlands (KSA)
+
+Four licensed poker operators.
+
+| Room | Network | fpdb |
+|---|---|:---:|
+| GGPoker.nl | GGNetwork | 🧪 (HUD 🚫) |
+| Holland Casino Online | iPoker | ❓ |
+| bet365.nl | iPoker | ❓ |
+| Unibet.nl | Relax Gaming | ❓ (HUD 🚫) |
+
+### Belgium, Nordics, Baltics, Czech Republic
+
+| Room | Market | Network | fpdb |
+|---|---|---|:---:|
+| GGPoker.be | Belgium | GGNetwork | 🧪 (HUD 🚫) |
+| Svenska Spel | Sweden | iPoker | ❓ |
+| GGPoker.se | Sweden | GGNetwork | 🧪 (HUD 🚫) |
+| Danske Spil | Denmark | GGNetwork | 🧪 (HUD 🚫) |
+| OlyBet | Estonia, Latvia | GGNetwork | 🧪 (HUD 🚫) |
+| PokerStars.cz | Czech Republic | PokerStars | ❓ |
+| partypoker.cz (King's Casino) | Czech Republic | partypoker | ❓ |
+
+### United Kingdom
+
+Great Britain is not ring-fenced: UK-licensed rooms seat British players in
+their international pool. Read the *International* table above —
+GGPoker.co.uk, PokerStars, 888poker, partypoker and the iPoker skins (Sky Poker,
+Betfair, William Hill, bet365) all hold UK licences.
 
 ---
 
