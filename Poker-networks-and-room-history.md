@@ -70,7 +70,7 @@ rather than guessed.
 | **iPoker** | Playtech Poker | c. 2004 – | Europe, regulated | iPoker | active |
 | **Winamax** | — | 2006 – | France, Spain, Portugal | Winamax | active |
 | **Winning Poker Network** | WPN, ex-Yatahay | 2011 – | US-facing, international | Winning | active |
-| **Chico** | Chico Poker Network | 2010s – | US-facing | BetOnline (old client only) | active |
+| **Chico** | Chico Poker Network | 2010s – | US-facing | BetOnline (old client only) | active (BetOnline, SportsBetting; TigerGaming closed October 2026) |
 | **PaiWangLuo** | PWL, Bodog network | 2000s – | Americas, Asia | Bovada | active |
 | **GGNetwork** | GG | 2014 – | worldwide, regulated | GGPoker | active |
 | **Relax Gaming** | — | 2020s – | regulated Europe (Unibet) | Unibet | active |
@@ -88,7 +88,7 @@ rather than guessed.
 | **Cake** | Cake Poker Network | 2004 – 2012 | US-facing | Cake | rebranded Revolution |
 | **Revolution Gaming** | ex-Cake | 2012 – late 2010s | US-facing | Cake | defunct |
 | **Horizon** | successor to Cake | 2016 – 2025 | US-facing | — | defunct, 30 November 2025 |
-| **Merge Gaming** | Merge | mid-2000s – 2010s | US-facing | Merge | defunct |
+| **Merge Gaming** | Merge | c. 2005/2006 – June 2025 | US-facing | Merge | defunct (poker closure reported June 2025, after years of near-empty tables) |
 | **Everleaf** | — | 2000s – 2013 | Europe, US-facing | Everleaf | license-withdrawn (Malta, July 2013) |
 | **Yatahay** | — | c. 2007 – 2011 | US-facing | — | rebranded Winning Poker Network |
 | **Everest** | Everest Poker | 2000s – 2012 standalone | Europe, France | Everest | network-migrated to iPoker |
@@ -143,10 +143,14 @@ gantt
     Full Tilt                 :2004, 2011
     Cake                      :2004, 2012
     Revolution                :2012, 2018
-    Merge                     :2006, 2016
+    Merge                     :2006, 2025
     Yatahay                   :2007, 2011
     Horizon                   :2016, 2025
 ```
+
+The Merge bar runs to its reported closure in June 2025, but most of its traffic
+was gone well before: by 2021 Carbon Poker was one of the last rooms left on a
+nearly deserted network. See [Merge Gaming](#merge-gaming-2005--2025) below.
 
 **The three breaks**
 
@@ -166,6 +170,11 @@ gantt
   share of their operators, a move still visible in RedStar (2019), BestPoker
   (2020), Svenska Spel (2023), Sky Poker (2025), PMU (2025) and bwin.fr /
   partypoker.fr (2025).
+- **2026 — brands and engines part ways.** PokerStars launches on FanDuel in
+  the US on Playtech's iPoker engine (1 April), while in the UK Betfair (August),
+  PokerStars UK (October) and Paddy Power (October) move the other way, from
+  iPoker or the old PokerStars.uk client onto PokerStars on Betfair. A brand
+  name alone no longer tells you which converter reads a file.
 
 ---
 
@@ -181,6 +190,9 @@ once a site is gone.
 |---|---|---|---|---|
 | PokerStars | PokerStars | worldwide | D/M | active |
 | PokerStars on Betfair | iPoker (Betfair Poker, until 13 August 2026) → PokerStars (from 13 August); PokerStars UK migration completed 7 October 2026 | UK | D/M | active |
+| PokerStars UK (old client) | PokerStars | UK | D/M | merged into PokerStars on Betfair, 7 October 2026; the old PokerStars.uk software no longer deals |
+| Paddy Power Poker | iPoker → PokerStars on Betfair (28 October 2026) | UK, Ireland | D/M | network-migrated |
+| PokerStars on FanDuel | iPoker (launched 1 April 2026) | United States (MI, NJ, PA); Ontario | D/M | active; PokerStars brand on the iPoker engine — import as iPoker, fpdb untested |
 | BetRivers Poker | Run It Once Poker → BetRivers US network | United States (MI, PA, DE, WV) | D/M | active |
 | partypoker | partypoker | worldwide | D/M | active; .fr and .es moved to iPoker in September 2025 |
 | 888poker / Pacific Poker | 888 | worldwide | D/M | active |
@@ -200,18 +212,18 @@ once a site is gone.
 | BestPoker | Entraction / MPN → iPoker (2020) | Baltics | D | network-migrated |
 | Swiss Casinos | iPoker (2020) | Switzerland | D/M | active |
 | Svenska Spel | own → iPoker (2023) | Sweden | D/M | network-migrated |
-| Sky Poker | own → iPoker (2025) | UK | D/M | network-migrated |
+| Sky Poker | own → iPoker (2025) | UK | D/M | network-migrated; move to PokerStars on Betfair announced |
 | Americas Cardroom (ACR) | DobroSoft / MyPokerNetwork → Ongame → Yatahay → WPN | US-facing | D/M | active; rebranded ACR Poker in 2023 |
-| Black Chip Poker | Merge → WPN | US-facing | D/M | network-migrated |
-| True Poker | Yatahay → WPN | US-facing | D | active |
-| BetOnline, TigerGaming, SportsBetting | Chico | US-facing | D/M | active |
+| Black Chip Poker | Merge → WPN (2012) | US-facing | D/M | network-migrated |
+| True Poker | Yatahay → WPN | US-facing | D | unverified — no longer listed among WPN's active rooms (September 2026) |
+| BetOnline, SportsBetting | Chico | US-facing | D/M | active; SportsBetting took over TigerGaming's accounts in October 2026 |
 | Bodog → Ozoon, Bovada, Ignition | Bodog / PaiWangLuo | Americas, Asia | D/M | Bodog rebranded Ozoon in Canada (February 2026) |
 | WPT Global | own | international | D/M | active |
 | CoinPoker | own | crypto | D/M | active |
 | SWC Poker | own | crypto | D | active |
 | IDNPoker skins | IDNPoker | Asia | D/M | active |
 
-**2026 US and UK changes.** PokerStars on FanDuel uses Playtech's iPoker technology and iPoker XML hand histories despite its PokerStars branding. In the UK, the old Betfair Poker product left iPoker on 13 August 2026 for PokerStars software; PokerStars UK player accounts moved to PokerStars on Betfair on 7 October. BetRivers Poker continues the Run It Once product in four regulated states (Michigan, Pennsylvania, Delaware and West Virginia). [Playtech](https://www.playtech.com/playtech-expands-north-american-footprint-integrating-ipoker-into-new-fanduel-poker-product/) · [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/) · [BetRivers / Splash the Pot](https://pokerindustrypro.com/news/article/222899-betrivers-poker-launches-splash-pot-across-us)
+**2026 US and UK changes.** PokerStars on FanDuel, launched on 1 April 2026 in Michigan, New Jersey and Pennsylvania (and present in Ontario), uses Playtech's iPoker technology and iPoker XML hand histories despite its PokerStars branding; PokerTracker tells users to set it up as iPoker, Zoom tables included. In the UK, the old Betfair Poker product left iPoker on 13 August 2026 for PokerStars software; PokerStars UK player accounts moved to PokerStars on Betfair on 7 October, and Paddy Power Poker followed on 28 October. Sky Poker's move is announced. So four lines must be kept apart: Betfair on iPoker (until August 2026), Betfair UK on PokerStars (since), the old PokerStars.uk client (until October 2026), and PokerStars on FanDuel on iPoker. BetRivers Poker continues the Run It Once product in four regulated states (Michigan, Pennsylvania, Delaware and West Virginia). [Playtech](https://www.playtech.com/playtech-expands-north-american-footprint-integrating-ipoker-into-new-fanduel-poker-product/) · [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/) · [BetRivers / Splash the Pot](https://pokerindustrypro.com/news/article/222899-betrivers-poker-launches-splash-pot-across-us)
 
 ### Rooms that closed
 
@@ -241,14 +253,39 @@ once a site is gone.
 | RPM Poker | Merge | US-facing | ? – 2012 | acquired; balances moved to other Merge skins | [rpmpoker.com](https://web.archive.org/web/*/http://rpmpoker.com) |
 | FeltStars | Merge | US-facing | ? – 2012 | defunct | [feltstars.com](https://web.archive.org/web/*/http://feltstars.com) |
 | Hero Poker | Merge | US-facing | ? – 2010s | defunct | [heropoker.com](https://web.archive.org/web/*/http://heropoker.com) |
+| Aced Poker | Merge | US-facing | ? – 2010s | defunct (unspecified) | [acedpoker.com](https://web.archive.org/web/*/http://acedpoker.com) |
 | OverBet Poker | Merge | US-facing | ? – 2013 | merged into Merge partners | [overbet.com](https://web.archive.org/web/*/http://overbet.com) |
 | IronDuke Poker | Merge | US-facing | ? – 2013 | merged | [irondukepoker.com](https://web.archive.org/web/*/http://irondukepoker.com) |
-| Carbon Poker | Merge | US-facing | ? | unverified | [carbonpoker.ag](https://web.archive.org/web/*/http://carbonpoker.ag) |
+| PokerHost | Merge → other networks | US-facing | ? – 2018 | defunct | [pokerhost.com](https://web.archive.org/web/*/http://pokerhost.com) |
+| Carbon Poker | Merge | US-facing | ? – June 2025 | defunct (network-closure) — poker closed; Carbon's casino and sportsbook carry on | [carbonpoker.ag](https://web.archive.org/web/*/http://carbonpoker.ag) |
+| PlayersOnly | Merge | US-facing | ? – June 2025 | defunct (network-closure) — poker closed; other products carry on | [playersonly.ag](https://web.archive.org/web/*/http://playersonly.ag) |
+| Sportsbook.ag (poker) | Merge | US-facing | ? | unspecified — former Merge partner; poker history still to document | [sportsbook.ag](https://web.archive.org/web/*/http://sportsbook.ag) |
+| TigerGaming | Chico | US-facing | 1999 – 28 October 2026 | acquired — accounts moved to SportsBetting.ag | [tigergaming.com](https://web.archive.org/web/*/http://tigergaming.com) |
 | Everygame, Juicy Stakes | Cake / Revolution → Horizon | US-facing | ? – 2025 | defunct, 30 November 2025 | — |
 | Minted Poker and other Everleaf skins | Everleaf | Europe, US-facing | ? – 2013 | license-withdrawn | — |
 | PokerBaazi, Adda52, Spartan Poker, 9stacks | own | India | 2010s – 2025 | legal-shutdown (India's ban on online money games, August 2025) | — |
 | Betcoin Poker | own | crypto | ? – 2017 | defunct, 25 December 2017 | — |
 | Parions Sport Poker (FDJ) | iPoker | France | 2023 – 2026 | merged into Unibet.fr after FDJ bought Kindred | [parionssport.fdj.fr](https://web.archive.org/web/*/https://enligne.parionssport.fdj.fr) |
+
+### Merge Gaming, 2005 – 2025
+
+Merge is a good example of why a tracker's setup guide is not proof that a
+network still deals: PokerTracker 4 still documents Merge auto-import and HUD
+setup, long after the tables emptied.
+
+- **2012** — Black Chip Poker leaves Merge for WPN; RPM Poker and FeltStars
+  close.
+- **2010s** — PokerHost leaves for other networks (it closes in 2018); Hero
+  Poker, Aced Poker, OverBet and IronDuke disappear.
+- **2021** — Carbon Poker is one of the last rooms left on a nearly deserted
+  network.
+- **June 2025** — the Merge poker network is reported closed; Carbon and
+  PlayersOnly keep their casino and sportsbook but no longer deal poker. Later
+  listings (August 2026) still attach Carbon to Merge, without showing any
+  real poker activity.
+
+No Merge room is known to deal real-money poker in November 2026. fpdb keeps
+its Merge converter so that archives still import.
 
 ---
 

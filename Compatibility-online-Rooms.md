@@ -28,7 +28,8 @@ poker press on that date.
 | 🧪 | **Converter tested** — fpdb's test suite reads sample hands from this room, but no player has reported on the current client |
 | ❓ | **Should work, unconfirmed** — the room is on a network fpdb reads, nobody has tried |
 | ⚠️ | **Partly** — works for some formats or platforms only (see the notes) |
-| 🚫 | **HUD forbidden** — the room's own rules ban third-party HUDs, or its tables are anonymous |
+| 🚫 | **HUD forbidden** — the room's own rules ban third-party HUDs |
+| 🎭 | **Anonymous tables** — a HUD can run, but opponents get a new identity every session, so stats never build up |
 | ❌ | **Not supported** — fpdb has no converter, or the room writes no hand history |
 | ⛔ | **Disabled** — the code exists but is switched off in fpdb |
 | ⬜ | **Unknown** — we have not identified the software the room runs, so nobody can say yet |
@@ -43,6 +44,14 @@ room is limited to one OS, the notes say so.
 draw a HUD there; the room will close your account for it. Some rooms go further
 and forbid any tracker running next to their client, even one you only use for
 post-session review — the notes say which.
+
+**Three questions, not one.** Whether a HUD *works* (technically), whether the
+room *allows* it (its terms), and whether opponents *keep their identity*
+between sessions are separate questions. A ✅ in the HUD column means fpdb's
+HUD works and the room's terms allow a classic HUD; it does not mean every kind
+of HUD is allowed — see [Room rules on HUDs](#room-rules-on-huds) for the
+restrictions (no dynamic or positional HUD on PokerStars, Winamax or iPoker,
+for instance).
 
 A ❓ is an invitation. If you play one of those rooms, tell us what you see in
 an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ into
@@ -65,9 +74,9 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | **bet365** (since July 2026) | iPoker | ⚠️ | ❓ | ❓ | ⚠️ | Windows only. PLO cash verified. [Details](#bet365) |
 | **PMU PLAY** (since 2025) | iPoker | ⚠️ | ❓ | ❓ | ⚠️ | PLO cash verified. [Details](#pmu-play) |
 | **partypoker.fr / bwin.fr** (since Sept 2025) | iPoker | ❓ | ❓ | ❓ | ❓ | |
-| **Betclic** — current client | Betclic (in-house) | ⚠️ | ❓ | ❓ | 🚫 | PLO cash verified; read by the iPoker converter ¹. [Details](#betclic) |
-| **Betclic** — archives up to Dec 2024 | iPoker | ✅ | ✅ | ✅ | — | Old files still import |
-| **Unibet.fr** | Relax Gaming | ⚠️ | ❓ | ❓ | 🚫 | PLO cash import verified ². [Details](#unibetfr) |
+| **Betclic** — current client | Betclic (in-house) | ⚠️ | ❓ | ❓ | ❓ | PLO cash verified; read by the iPoker converter. HUD rules not confirmed ¹. [Details](#betclic) |
+| **Betclic** — archives up to Dec 2024 | iPoker | ✅ | ✅ | ✅ | — | Old files still import; the old client's tables are gone |
+| **Unibet.fr** | Relax Gaming | ⚠️ | ❓ | ❓ | ⚠️ | PLO cash import verified. PT4 and Hand2Note run a live HUD here; fpdb's HUD is in progress ([#729](https://github.com/jejellyroll-fr/fpdb-3/issues/729)) ². [Details](#unibetfr) |
 | ~~Parions Sport Poker~~ | — | — | — | — | — | Closed March 2026; old files import as iPoker |
 
 ### International (.com)
@@ -75,16 +84,16 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
 | **PokerStars** .com | PokerStars | ✅ | ✅ | ❓ | ✅ | [Details](#pokerstars) |
-| **PokerStars on Betfair** (UK) | PokerStars | ❓ | ❓ | ❓ | ❓ | Betfair's former iPoker room moved to PokerStars software in August 2026; PokerStars UK followed in October ⁹ |
-| **GGPoker** / GGNetwork / GGPoker ON | GGPoker | 🧪 | 🧪 | 🧪 | 🚫 | Flip & Go, All-In or Fold, Rush & Cash, bomb pots ¹⁴. All third-party tools banned since October 2026 ³ |
+| **PokerStars on Betfair** (UK) | PokerStars | ❓ | ❓ | ❓ | ❓ | Betfair's former iPoker room moved to PokerStars software in August 2026; PokerStars UK followed in October, Paddy Power Poker on 28 October ⁹ |
+| **GGPoker** / GGNetwork / GGPoker ON | GGPoker | 🧪 | 🧪 | 🧪 | 🚫 | Flip & Go, All-In or Fold, Rush & Cash, bomb pots ¹⁴. All third-party tools banned since 15 October 2026 ³ |
 | **partypoker** .com | PartyPoker | ❓ | ❓ | ❓ | 🚫 | HUDs banned since June 2019; downloaded hands have anonymous opponents ⁴ |
-| **888poker** | 888 (Pacific) | 🧪 | 🧪 | 🧪 | ❓ | Room allows external HUDs |
+| **888poker** | 888 (Pacific) | 🧪 | 🧪 | 🧪 | ❓ | Room allows classic HUDs, with limits on third-party software ¹⁹. PT4's SNAP HUD is Windows only |
 | **888poker US** / **WSOP.com** (NJ, NV, PA, MI) | 888 (Pacific) | ❓ | ❓ | ❓ | ❓ | Same 888 software; HUD rules vary by state |
-| **iPoker** skins (William Hill, Betsson, Sky Poker, …) | iPoker | 🧪 | 🧪 | 🧪 | ❓ | Room allows external HUDs. Sky Poker moved here in 2025; Betfair's old client left iPoker in August 2026 ⁹ |
+| **iPoker** skins (William Hill, Betsson, Sky Poker, …) | iPoker | 🧪 | 🧪 | 🧪 | ❓ | Room allows classic HUDs, not dynamic or positional ones. Sky Poker moved here in 2025 (a move to PokerStars is announced); Betfair left iPoker in August 2026 and Paddy Power in October ⁹ |
 | **Svenska Spel** | iPoker | ❓ | ❓ | ❓ | ❓ | On iPoker since 2023 (Sweden only) |
-| **ACR**, Black Chip, Ya Poker, True Poker | Winning Poker Network | 🧪 | 🧪 | 🧪 | ❓ | CAP, bomb-pot cash tables and Sun Run re-entry tournaments ¹⁵. HUDs allowed for now; a ban is under review ⁵ |
-| **BetOnline**, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ❓ | ❓ | Boost fast-fold cash, Windfall lottery SNGs, short deck and bomb-pot events ¹⁶. Converter is for the old client ⁶ |
-| **Ignition / Bovada / Ozoon** (ex-Bodog) | PaiWangLuo | 🧪 | — | — | 🚫 | Anonymous tables; cash only in the converter. Bodog became Ozoon in February 2026 |
+| **ACR**, Black Chip, Ya Poker, PokerKing | Winning Poker Network | 🧪 | 🧪 | 🧪 | ❓ | CAP, bomb-pot cash tables and Sun Run re-entry tournaments ¹⁵. HUDs explicitly allowed by the terms; a broader ban is under review ⁵. True Poker: current activity unverified |
+| **BetOnline**, SportsBetting | Chico | ❓ | ❓ | ❓ | ❓ | Boost fast-fold cash, Windfall lottery SNGs, short deck and bomb-pot events ¹⁶. Converter is for the old client ⁶. TigerGaming closed on 28 October 2026 ¹⁸ |
+| **Ignition / Bovada / Ozoon** (ex-Bodog) | PaiWangLuo | 🧪 | — | — | 🎭 | Anonymous tables; cash only in the converter. PT4 runs a HUD through its hand grabber ²⁰. Bodog became Ozoon in February 2026 |
 | **Kings Club Pkr** | Kings Club | 🧪 | 🧪 | 🧪 | ❓ | Unlicensed US site, browser client |
 
 ### Crypto
@@ -92,7 +101,7 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
 | **SWC Poker** | SWC | ✅ | ❓ | ✅ | ✅ | [Details](#swc-poker) |
-| **CoinPoker** | CoinPoker | ⛔ | ⛔ | ⛔ | 🚫 | Still disabled in fpdb. Cash formats include Splash / Mega Splash (0.1 BB Splash Fee), Run It Twice / RIT+1 and Fast & Furious 7-2 bounty ¹³; HUDs banned since 9 June 2026 |
+| **CoinPoker** | CoinPoker | ⛔ | ⛔ | ⛔ | 🚫 | Still disabled in fpdb. Cash formats include Splash / Mega Splash (0.1 BB Splash Fee), Run It Twice / RIT+1 and Fast & Furious 7-2 bounty ¹³; HUDs and in-game opponent analysis banned (terms updated 17 June 2026) |
 
 ### Italy
 
@@ -102,7 +111,7 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | **Sisal Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since December 2024 |
 | **SNAI Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since 2 May 2026 |
 | **iPoker Italy** skins | iPoker | ❓ | ❓ | ❓ | ❓ | Lottomatica, Goldbet, Planetwin365, Eurobet, Gioco Digitale, bwin.it, AdmiralBet, bet365.it |
-| **People's Poker** | Microgame | ❌ | ❌ | ❌ | — | No converter |
+| **People's Poker** | Microgame | ❌ | ❌ | ❌ | — | No converter yet; the room stores hands locally and PT4 imports them, so a converter is possible ²¹ |
 
 Every other room — the ones fpdb cannot read yet, and the ones nobody has
 looked at — is in the [room directory](#room-directory-by-market) below.
@@ -120,8 +129,10 @@ links, is on [[Poker networks and room history|Poker-networks-and-room-history]]
 | **Horizon** (Everygame, Juicy Stakes) | ✘ | Network closed on 30 November 2025 |
 | **Microgaming** (MPN) | ✔ legacy | Network closed in May 2020 |
 | **OnGame** | ✔ legacy | Network closed in 2016 |
-| Absolute · Boss · Enet · Entraction · Everest · Everleaf · Full Tilt · Merge · PKR | ✔ legacy | Networks closed or absorbed |
-| Betfair — old client | ✔ legacy | Betfair now deals on iPoker (see the iPoker row) |
+| **Merge** (Carbon, PlayersOnly, Lock, …) | ✔ legacy | Network nearly empty for years; poker reported closed in June 2025. No Merge room is known to deal real-money poker today |
+| **TigerGaming** | ❓ (BetOnline) | Closed on 28 October 2026; accounts moved to SportsBetting.ag ¹⁸ |
+| Absolute · Boss · Enet · Entraction · Everest · Everleaf · Full Tilt · PKR | ✔ legacy | Networks closed or absorbed |
+| Betfair — own client (2000s) | ✔ legacy | Betfair then dealt on iPoker until August 2026, and on PokerStars software since (see the PokerStars on Betfair row) |
 | **PokerBaazi**, **Adda52**, **Spartan Poker**, **9stacks** and other Indian rooms | ✘ | Real-money poker shut down when India banned online money games in August 2025 |
 | **Betcoin Poker** | ✘ | Poker room closed on 25 December 2017 |
 | **Parions Sport Poker** | iPoker | Folded into Unibet.fr in March 2026 |
@@ -152,13 +163,14 @@ If you want a ❌ room supported, the way in is
 |---|---|:---:|:---:|---|
 | PokerStars .com (including UK players on PokerStars on Betfair since 7 October 2026) | PokerStars | ✅ | ✅ | |
 | GGPoker .com / .eu, Natural8 (Asia), PokerOK (CIS), 7XL Poker (Israel), OlyBet (Baltics), GGPuke (China), PokerArabia (Lebanon), GGPoker.ph | GGNetwork | 🧪 | 🚫 | One shared pool, one format ³ |
-| RedStar, Betsson, Betsafe, Guts, Champion Poker, William Hill, bet365, Sky Poker | iPoker | 🧪 | ❓ | |
-| Americas Cardroom (ACR), PokerKing, Black Chip Poker, Ya Poker, True Poker | Winning Poker Network | 🧪 | ❓ | ⁵ |
+| RedStar, Betsson, Betsafe, Guts, Champion Poker, William Hill, bet365, Sky Poker | iPoker | 🧪 | ❓ | Sky Poker's move to PokerStars is announced |
+| Americas Cardroom (ACR), PokerKing, Black Chip Poker, Ya Poker | Winning Poker Network | 🧪 | ❓ | ⁵ |
+| True Poker | Winning Poker Network | 🧪 | ❓ | Current activity unverified: no longer listed among WPN's active rooms |
 | partypoker .com, bwin .com, Coral | partypoker | ❓ | 🚫 | ⁴ |
-| 888poker .com | 888 | 🧪 | ❓ | |
-| BetOnline, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ⁶ |
-| Ignition, Bovada, Ozoon (ex-Bodog, Canada), Bodog88 | PaiWangLuo | 🧪 | 🚫 | Anonymous tables |
-| Unibet .com | Relax Gaming | ❓ | 🚫 | Same platform as Unibet.fr |
+| 888poker .com | 888 | 🧪 | ❓ | ¹⁹ |
+| BetOnline, SportsBetting (including former TigerGaming accounts) | Chico | ❓ | ❓ | ⁶ ¹⁸ |
+| Ignition, Bovada, Ozoon (ex-Bodog, Canada), Bodog88 | PaiWangLuo | 🧪 | 🎭 | Anonymous tables ²⁰ |
+| Unibet .com | Relax Gaming | ❓ | ❓ | Not the same client as Unibet.fr: Hand2Note's live HUD support stops at the French client, and PT4 says local hand-history storage exists only in some Unibet markets ² |
 | WPT Global | WPT Global (own) | ❌ | 🚫 | Third-party software banned at the tables |
 | CoinPoker | CoinPoker (own) | ⛔ | 🚫 | |
 | SWC Poker | SWC (own) | ✅ | ✅ | |
@@ -258,7 +270,7 @@ Shares its pool with Spain and Portugal on most rooms. Details in the
 | Eurobet, Gioco Digitale, bwin.it | iPoker | ❓ | Entain; left the old bwin/party network |
 | AdmiralBet, bet365.it, E-Play24 rooms | iPoker | ❓ | |
 | 888poker.it | 888 | ❓ | Ring-fenced 888 pool |
-| People's Poker and its skins | Microgame | ❌ | All-Italian network |
+| People's Poker and its skins | Microgame | ❌ | All-Italian network; a converter is possible ²¹ |
 
 ### Germany (GGL)
 
@@ -280,7 +292,7 @@ Four licensed poker operators.
 | GGPoker.nl | GGNetwork | 🧪 (HUD 🚫) |
 | Holland Casino Online | iPoker | ❓ |
 | bet365.nl | iPoker | ❓ |
-| Unibet.nl | Relax Gaming | ❓ (HUD 🚫) |
+| Unibet.nl | Relax Gaming | ❓ |
 
 ### Belgium, Nordics, Baltics, Czech Republic
 
@@ -299,14 +311,20 @@ Four licensed poker operators.
 Great Britain is not ring-fenced: UK-licensed rooms seat British players in
 their international pool. Read the *International* table above —
 GGPoker.co.uk, PokerStars, 888poker, partypoker and the iPoker skins (Sky Poker,
-Betfair, William Hill, bet365) all hold UK licences.
+William Hill, bet365) all hold UK licences.
+
+The UK market moved in autumn 2026: Betfair Poker left iPoker for PokerStars
+software on 13 August, PokerStars UK players moved to PokerStars on Betfair on
+7 October (the old PokerStars.uk client no longer deals), and Paddy Power Poker
+joined on 28 October. Sky Poker has announced the same move ⁹.
 
 ---
 
 ## Details by room
 
-Only rooms with at least one player report are detailed here. Unless a note
-says otherwise, each line was verified on Windows, macOS and Linux.
+Only rooms with at least one player report are detailed here. A ✅ means
+someone confirmed it on at least one system; when a line has been checked on a
+specific system only, or the system was not recorded, the room's notes say so.
 
 ### Winamax
 
@@ -387,13 +405,15 @@ France — current client, in-house since December 2024.
 
 | Game | Format | Import | HUD |
 |---|---|:---:|:---:|
-| Cash | Pot-Limit Omaha | ✅ | 🚫 |
-| Cash | Hold'em | ❓ | 🚫 |
-| SNG | Sit & Go / Spin & Rush | ❓ | 🚫 |
-| MTT | Classic, KO, re-entry ¹¹ | ❓ | 🚫 |
+| Cash | Pot-Limit Omaha | ✅ | ❓ |
+| Cash | Hold'em | ❓ | ❓ |
+| SNG | Sit & Go / Spin & Rush | ❓ | ❓ |
+| MTT | Classic, KO, re-entry ¹¹ | ❓ | ❓ |
 
 PLO cash import was verified on 6 November 2026 (operating system not
-recorded). The room forbids live statistics, so the HUD was not tried.
+recorded). The HUD has not been tried: Betclic removed its own real-time
+statistics from the tables, but no clause in its terms has been found that
+bans third-party HUDs either ¹.
 
 ### Unibet.fr
 
@@ -401,25 +421,34 @@ France — on Relax Gaming since March 2026.
 
 | Game | Format | Import | HUD |
 |---|---|:---:|:---:|
-| Cash | Pot-Limit Omaha | ✅ | 🚫 |
-| Cash | Hold'em | ❓ | 🚫 |
-| SNG | HexaPro | ❓ | 🚫 |
-| MTT | Bounty | ❓ | 🚫 |
+| Cash | Pot-Limit Omaha | ✅ | ⚠️ |
+| Cash | Hold'em | ❓ | ⚠️ |
+| SNG | HexaPro | ❓ | ⚠️ |
+| SNG | Power Spin | ❓ | ⚠️ |
+| MTT | Bounty | ❓ | ⚠️ |
 
 PLO cash import was verified on 6 November 2026 (operating system not
-recorded). The room forbids software that analyses opponents, so the HUD was
-not tried; import for your own review is what works here.
+recorded). Other formats are partly covered by the converter's tests but not
+confirmed on real hands.
+
+**HUD.** PokerTracker 4's live HUD has been seen running on the French client,
+and Hand2Note documents live HUD support there (dynamic and positional HUDs
+included). fpdb's own HUD for Unibet.fr is in progress in
+[#729](https://github.com/jejellyroll-fr/fpdb-3/issues/729). Whether the
+operator's terms allow it is not settled ² — the ⚠️ means "works with other
+trackers, operator policy to be confirmed".
 
 ### Betclic — archives up to December 2024
 
-France, Spain, Portugal — files written while Betclic was on iPoker.
+France, Spain, Portugal — files written while Betclic was on iPoker. The HUD
+worked on that client; its tables no longer exist, so only import matters now.
 
-| Game | Format | Import | HUD |
-|---|---|:---:|:---:|
-| Cash | Hold'em | ✅ | ✅ |
-| Cash | Omaha | ✅ | ✅ |
-| SNG | Twister | ✅ | ✅ |
-| MTT | Classic | ✅ | ✅ |
+| Game | Format | Import |
+|---|---|:---:|
+| Cash | Hold'em | ✅ |
+| Cash | Omaha | ✅ |
+| SNG | Twister | ✅ |
+| MTT | Classic | ✅ |
 
 ### SWC Poker
 
@@ -437,17 +466,25 @@ France, Spain, Portugal — files written while Betclic was on iPoker.
 ¹ **Betclic** left iPoker in December 2024 for a client written in-house.
 Its hand histories are still read by fpdb's iPoker converter, through the
 Betclic skin it ships: PLO cash from the current client was verified on
-6 November 2026. Betclic removed real-time statistics from its tables, so the
-HUD stays forbidden.
+6 November 2026. Betclic removed real-time statistics from its tables; that
+removal alone does not prove a contractual ban on third-party HUDs, so the HUD
+status stays ❓ until the operator's terms say so explicitly.
 
 ² **Unibet.fr** runs on FDJ United's Relax Gaming platform. fpdb's Unibet
 converter reads its hand histories — PLO cash was verified on 6 November 2026
-— and still reads files from Unibet's former client. The room's rules forbid
-software that compiles and analyses opponents' data, so the HUD is 🚫.
+— and still reads files from Unibet's former client. PokerTracker 4's live HUD
+runs on the French client, and Hand2Note's documentation says the Unibet.fr
+client allows HUDs, dynamic and positional ones included — but that this does
+not extend to the international client. The French rules mention software
+that compiles and analyses opponents' data without saying clearly whether a
+tracker built from your own hands falls under it, so the operator's position is
+still to be confirmed. Unibet markets differ: PT4 notes that the *Store hand
+history locally* option exists only in some of them, so Unibet.fr results do
+not carry over to Unibet.com or Unibet.nl.
 
 ⁸ **PokerStars on FanDuel** is branded PokerStars but uses Playtech's iPoker network and XML histories. PT4 tells users to configure it as an iPoker skin; it is distinct from classic PokerStars text hand histories. Its Spin & Go tournaments are lottery-format SNGs. [Playtech](https://www.playtech.com/playtech-expands-north-american-footprint-integrating-ipoker-into-new-fanduel-poker-product/) · [PokerTracker](https://www.pokertracker.com/forums/viewtopic.php?f=58&p=381860&t=105738) · [Pokerfuse](https://pokerfuse.com/latest-news/2026/4/pokerstars-on-fanduel-rake-and-fees-breakdown/)
 
-⁹ **PokerStars on Betfair** followed two UK transitions: Betfair Poker left iPoker and launched on PokerStars software on 13 August 2026; PokerStars UK players moved to the co-branded platform on 7 October. The current room belongs under PokerStars, not among today's iPoker skins. [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/)
+⁹ **PokerStars on Betfair** followed two UK transitions: Betfair Poker left iPoker and launched on PokerStars software on 13 August 2026; PokerStars UK players moved to the co-branded platform on 7 October, and the old PokerStars.uk client stopped dealing. Paddy Power Poker joined the same platform on 28 October 2026; Sky Poker's move is announced but not done. The current rooms belong under PokerStars, not among today's iPoker skins; their hand histories written before the move are iPoker files. [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/)
 
 ¹⁰ **BetRivers Poker** is the US continuation of Run It Once Poker after its acquisition by Rush Street Interactive. Its shared network covers Michigan, Pennsylvania, Delaware and West Virginia; Splash the Pot is a cash-game feature. [Poker Industry PRO](https://pokerindustrypro.com/news/article/222899-betrivers-poker-launches-splash-pot-across-us) · [Card Player](https://www.cardplayer.com/wp-content/uploads/2025/08/38_15_web.pdf)
 
@@ -465,10 +502,18 @@ software that compiles and analyses opponents' data, so the HUD is 🚫.
 
 ¹⁷ **PokerStars.it** tournament awards can include tickets or entries to other tournaments, as shown in the event lobby and the operator's ticket guidance. [PokerStars.it](https://www.pokerstars.it/poker/gratis)
 
-³ **GGPoker** tightened its policy in October 2026, after a security incident:
-PokerTracker 4, Holdem Manager 3, Jurojin and any other third-party poker
-software are banned, and closing the HUD is not enough if the tracker keeps
-running next to the client. Only GGPoker's own PokerCraft and Smart HUD remain.
+¹⁸ **TigerGaming** closed on 28 October 2026 after 27 years. Its accounts and balances moved to SportsBetting.ag, on the same Chico network, and the TigerGaming app now points there. Old TigerGaming hand histories are Chico files. [SportsBetting.ag transition FAQ](https://promotions.sportsbetting.ag/tigergaming-transition) · [Global Poker Sites](https://globalpokersites.com/articles/tigergaming-closes-after-27-years-where-your-balance-went)
+
+¹⁹ **888poker** support gave contradictory answers in April 2026, then confirmed on 4 May 2026 that PokerTracker and HUDs are allowed. Its terms allow trackers that show statistics the player could see at their own table, and forbid data mining, real-time strategy advice and seat-selection scripts. Separately from the room's rules, PokerTracker 4's HUD on 888's SNAP fast-fold tables works on Windows but not on macOS.
+
+²⁰ **Ignition / Bovada** tables are anonymous, but that is not the same as a HUD ban: PokerTracker 4's Ignition Hand Grabber writes hand histories during play and drives a live HUD on these tables. The stats only cover the current session, since opponents get a new identity each time. fpdb has no hand grabber for these rooms; its converter reads cash hand histories only.
+
+²¹ **People's Poker** (Microgame, Italy) stores hand histories locally; PokerTracker 4 has a setup guide covering auto-import and a HUD. fpdb has no Microgame converter yet. Writing one needs a corpus of current hands first, to check that the format still matches what PT4's guide describes — if you play there, sample hands are welcome in an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues).
+
+³ **GGPoker** tightened its policy on 15 October 2026, after a security incident,
+with a list that names PokerTracker 4, Hand2Note, Holdem Manager 3 and
+DriveHUD 2 among others: any third-party poker software is banned, and closing
+the HUD is not enough if the tracker keeps running next to the client. Only GGPoker's own PokerCraft and Smart HUD remain.
 fpdb's GGPoker converter still reads the files, for archives or for review with
 the GG client closed — check GGPoker's terms before doing even that.
 
@@ -477,12 +522,18 @@ the GG client closed — check GGPoker's terms before doing even that.
 fpdb's PartyPoker converter is tested on files from 2010; nobody has reported on
 what the current client writes, so the import cells are ❓.
 
-⁵ **Winning Poker Network** turned ScreenShield on by default on 4 November
-2026 and says it is evaluating a broader ban on third-party software used
-alongside its client. No decision has been announced; this row may move to 🚫.
+⁵ **Winning Poker Network** terms are unusually precise: §4.1.3 allows
+digital trackers and HUDs built from hands the player took part in — never the
+hand in progress — and §4.1.8 even allows automatic notes from the player's own
+hands. WPN also turned ScreenShield on by default on 4 November 2026 and says it
+is evaluating a broader ban on third-party software used alongside its client.
+No decision has been announced; this row may move to 🚫. As of September 2026,
+WPN's active rooms are listed as ACR, Black Chip Poker, Ya Poker and PokerKing;
+True Poker no longer appears, so its current activity is unverified until
+someone sees real tables there.
 
-⁶ **Chico** is a network of its own — BetOnline, TigerGaming and
-SportsBetting — not part of WPN. fpdb's BetOnline converter was written for
+⁶ **Chico** is a network of its own — BetOnline and SportsBetting, plus
+TigerGaming until 28 October 2026 — not part of WPN. fpdb's BetOnline converter was written for
 the BetOnline client of the early 2010s; whether it reads what today's Chico
 client writes has not been checked.
 
@@ -527,19 +578,24 @@ terms let you run a HUD at its tables — and that is decided by the operator, n
 the network. PMU PLAY, partypoker.fr, bwin.fr and bet365 deal the same iPoker
 tables under four separate sets of French terms.
 
-| Room | Live HUD |
-|---|---|
-| PokerStars (.com, .fr), Winamax.fr | **Allowed** — for stats built only from hands you collected yourself; both name third-party trackers in their rules |
-| 888poker, iPoker skins | **Allowed** — both also ship a built-in HUD |
-| Winning Poker Network (ACR, …) | **Allowed for now** — a ban is under review ⁵ |
-| GGPoker | **Forbidden** — all third-party software, trackers included, since October 2026 ³ |
-| partypoker.com | **Forbidden** since June 2019 ⁴ |
-| WPT Global | **Forbidden** — third-party software banned at the tables; hand import for review is allowed |
-| CoinPoker | **Forbidden** since 9 June 2026 |
-| Ignition / Bovada / Bodog | **Pointless** — tables are anonymous |
-| Betclic | **Forbidden** — real-time statistics were removed from its tables |
-| Unibet.fr | **Forbidden** — rules forbid software that compiles and analyses opponents' data |
-| PMU PLAY, partypoker.fr, bwin.fr, bet365.fr | **No clause found** — check your own operator's terms |
+The table keeps the three questions apart: what the terms say, what they
+restrict even where a HUD is allowed, and what works technically.
+
+| Room | Live third-party HUD (terms) | Restrictions | Technical notes |
+|---|---|---|---|
+| PokerStars (classic client: .com, .fr, …) | **Allowed, with conditions** | Stats only from hands you collected yourself; no dynamic HUD that changes with the game situation, no positional HUD | |
+| Winamax | **Allowed, with conditions** | Classic HUD only; dynamic and positional features are not allowed | |
+| iPoker skins | **Allowed, with conditions** | No dynamic or positional HUD | Several skins also ship a built-in HUD |
+| 888poker | **Allowed, with conditions** | No data mining, real-time strategy advice or seat-selection scripts ¹⁹ | PT4's HUD on SNAP tables: Windows only |
+| Winning Poker Network (ACR, …) | **Explicitly allowed** (§4.1.3) | Only hands you took part in, never the hand in progress; a broader ban is under review ⁵ | |
+| Unibet.fr | **To be confirmed** | Rules mention opponent-analysis software without settling the case of a personal tracker ² | PT4 and Hand2Note run a live HUD; fpdb's is in progress ([#729](https://github.com/jejellyroll-fr/fpdb-3/issues/729)) |
+| Betclic | **To be confirmed** | Built-in real-time stats removed; no explicit ban found ¹ | Not tried |
+| GGPoker | **Forbidden** since 15 October 2026 | Even a tracker merely running next to the client ³ | |
+| partypoker.com | **Forbidden** since June 2019 ⁴ | | Downloaded hands have anonymous opponents |
+| WPT Global | **Forbidden** at the tables | Hand import for review is allowed | |
+| CoinPoker | **Forbidden** (terms updated 17 June 2026) | Personal analysis away from the tables is allowed | |
+| Ignition / Bovada / Ozoon | **Technically possible** | | Anonymous tables: stats only last a session; PT4 needs its hand grabber ²⁰ |
+| PMU PLAY, partypoker.fr, bwin.fr, bet365.fr | **No clause found** | Check your own operator's terms | |
 
 This is a summary of published operator rules and of the poker press, not legal
 advice, and rules change more often than this page does. Reviewing your own
