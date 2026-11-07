@@ -14,7 +14,7 @@ disabled), see
 
 ![PokerStars.COM demo hands imported and displayed by fpdb](Images/hand-viewer.png)
 
-**Last reviewed on 6 November 2026, against release 3.10.0.** Room
+**Last reviewed on 7 November 2026, against release 3.10.0.** Room
 closures, network moves and HUD bans were checked room by room against the
 poker press on that date.
 
@@ -75,14 +75,15 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
 | **PokerStars** .com | PokerStars | ✅ | ✅ | ❓ | ✅ | [Details](#pokerstars) |
-| **GGPoker** / GGNetwork / GGPoker ON | GGPoker | 🧪 | 🧪 | 🧪 | 🚫 | All third-party tools banned since October 2026, trackers included ³ |
+| **PokerStars on Betfair** (UK) | PokerStars | ❓ | ❓ | ❓ | ❓ | Betfair's former iPoker room moved to PokerStars software in August 2026; PokerStars UK followed in October ⁹ |
+| **GGPoker** / GGNetwork / GGPoker ON | GGPoker | 🧪 | 🧪 | 🧪 | 🚫 | Flip & Go, All-In or Fold, Rush & Cash, bomb pots ¹⁴. All third-party tools banned since October 2026 ³ |
 | **partypoker** .com | PartyPoker | ❓ | ❓ | ❓ | 🚫 | HUDs banned since June 2019; downloaded hands have anonymous opponents ⁴ |
 | **888poker** | 888 (Pacific) | 🧪 | 🧪 | 🧪 | ❓ | Room allows external HUDs |
 | **888poker US** / **WSOP.com** (NJ, NV, PA, MI) | 888 (Pacific) | ❓ | ❓ | ❓ | ❓ | Same 888 software; HUD rules vary by state |
-| **iPoker** skins (Betfair, William Hill, Betsson, Sky Poker, …) | iPoker | 🧪 | 🧪 | 🧪 | ❓ | Room allows external HUDs. Sky Poker moved here in 2025 |
+| **iPoker** skins (William Hill, Betsson, Sky Poker, …) | iPoker | 🧪 | 🧪 | 🧪 | ❓ | Room allows external HUDs. Sky Poker moved here in 2025; Betfair's old client left iPoker in August 2026 ⁹ |
 | **Svenska Spel** | iPoker | ❓ | ❓ | ❓ | ❓ | On iPoker since 2023 (Sweden only) |
-| **ACR**, Black Chip, Ya Poker, True Poker | Winning Poker Network | 🧪 | 🧪 | 🧪 | ❓ | HUDs allowed for now; a ban is under review ⁵ |
-| **BetOnline**, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ❓ | ❓ | Converter written for the old BetOnline client ⁶ |
+| **ACR**, Black Chip, Ya Poker, True Poker | Winning Poker Network | 🧪 | 🧪 | 🧪 | ❓ | CAP, bomb-pot cash tables and Sun Run re-entry tournaments ¹⁵. HUDs allowed for now; a ban is under review ⁵ |
+| **BetOnline**, TigerGaming, SportsBetting | Chico | ❓ | ❓ | ❓ | ❓ | Boost fast-fold cash, Windfall lottery SNGs, short deck and bomb-pot events ¹⁶. Converter is for the old client ⁶ |
 | **Ignition / Bovada / Ozoon** (ex-Bodog) | PaiWangLuo | 🧪 | — | — | 🚫 | Anonymous tables; cash only in the converter. Bodog became Ozoon in February 2026 |
 | **Kings Club Pkr** | Kings Club | 🧪 | 🧪 | 🧪 | ❓ | Unlicensed US site, browser client |
 
@@ -91,13 +92,13 @@ an [issue](https://github.com/jejellyroll-fr/fpdb-3/issues) — turning a ❓ in
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
 | **SWC Poker** | SWC | ✅ | ❓ | ✅ | ✅ | [Details](#swc-poker) |
-| **CoinPoker** | CoinPoker | ⛔ | ⛔ | ⛔ | 🚫 | Switched off in fpdb; room banned HUDs on 9 June 2026 |
+| **CoinPoker** | CoinPoker | ⛔ | ⛔ | ⛔ | 🚫 | Still disabled in fpdb. Cash formats include Splash / Mega Splash (0.1 BB Splash Fee), Run It Twice / RIT+1 and Fast & Furious 7-2 bounty ¹³; HUDs banned since 9 June 2026 |
 
 ### Italy
 
 | Room | Network | Cash | SNG | MTT | HUD | Notes |
 |---|---|:---:|:---:|:---:|:---:|---|
-| **PokerStars.it** | PokerStars | ❓ | ⚠️ | ❓ | ⚠️ | Classic SNG verified on Windows. [Details](#pokerstarsit) |
+| **PokerStars.it** | PokerStars | ❓ | ⚠️ | ❓ | ⚠️ | Classic SNG verified on Windows; some tournament prizes are tickets ¹⁷. [Details](#pokerstarsit) |
 | **Sisal Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since December 2024 |
 | **SNAI Poker** | PokerStars.it | ❓ | ❓ | ❓ | ❓ | On the PokerStars network since 2 May 2026 |
 | **iPoker Italy** skins | iPoker | ❓ | ❓ | ❓ | ❓ | Lottomatica, Goldbet, Planetwin365, Eurobet, Gioco Digitale, bwin.it, AdmiralBet, bet365.it |
@@ -149,9 +150,9 @@ If you want a ❌ room supported, the way in is
 
 | Room | Network | fpdb | HUD | Notes |
 |---|---|:---:|:---:|---|
-| PokerStars .com | PokerStars | ✅ | ✅ | |
+| PokerStars .com (including UK players on PokerStars on Betfair since 7 October 2026) | PokerStars | ✅ | ✅ | |
 | GGPoker .com / .eu, Natural8 (Asia), PokerOK (CIS), 7XL Poker (Israel), OlyBet (Baltics), GGPuke (China), PokerArabia (Lebanon), GGPoker.ph | GGNetwork | 🧪 | 🚫 | One shared pool, one format ³ |
-| RedStar, Betfair, Betsson, Betsafe, Guts, Champion Poker, William Hill, bet365, Sky Poker | iPoker | 🧪 | ❓ | |
+| RedStar, Betsson, Betsafe, Guts, Champion Poker, William Hill, bet365, Sky Poker | iPoker | 🧪 | ❓ | |
 | Americas Cardroom (ACR), PokerKing, Black Chip Poker, Ya Poker, True Poker | Winning Poker Network | 🧪 | ❓ | ⁵ |
 | partypoker .com, bwin .com, Coral | partypoker | ❓ | 🚫 | ⁴ |
 | 888poker .com | 888 | 🧪 | ❓ | |
@@ -178,7 +179,7 @@ converter for any of them.
 
 | App | fpdb | Notes |
 |---|:---:|---|
-| ClubGG | ❌ | GGPoker's social app (US) |
+| ClubGG, HHPoker | ❌ | ClubGG is GGPoker's social app; HHPoker is a poker-club app. Neither is presented as supported by fpdb. |
 | PPPoker, PokerBros, Upoker, KKPoker, X-Poker | ❌ | |
 | TON Poker | ❌ | Runs inside Telegram |
 
@@ -197,7 +198,9 @@ Multi-State Internet Gaming Agreement (MSIGA).
 
 | Room | States | Network | fpdb | Notes |
 |---|---|---|:---:|---|
-| PokerStars US, PokerStars on FanDuel | NJ, MI, PA | PokerStars | ❓ | Shared pool since April 2026 |
+| PokerStars US | NJ, MI, PA | PokerStars | ❓ | Shared pool |
+| PokerStars on FanDuel | NJ, MI, PA; Ontario | iPoker | ❓ | Separate iPoker XML hand histories, not classic PokerStars text; Spin & Go / lottery tournaments ⁸ |
+| BetRivers Poker | MI, PA, DE, WV | Run It Once → BetRivers | ❌ | US network; cash-game Splash the Pot ¹⁰ |
 | WSOP.com | NV, NJ, MI, PA | 888 software | ❓ | |
 | 888poker NJ | NJ | 888 software | ❓ | Shares players with WSOP.com |
 | BetMGM Poker, Borgata Poker, partypoker NJ | NJ, MI, PA | partypoker US | ❓ | |
@@ -248,7 +251,7 @@ Shares its pool with Spain and Portugal on most rooms. Details in the
 
 | Room | Network | fpdb | Notes |
 |---|---|:---:|---|
-| PokerStars.it | PokerStars | ⚠️ | |
+| PokerStars.it | PokerStars | ⚠️ | Some MTT prizes are awarded as tournament tickets ¹⁷ |
 | Sisal | PokerStars | ❓ | Since December 2024 |
 | SNAI | PokerStars | ❓ | Since 2 May 2026 |
 | Lottomatica, Goldbet, Planetwin365 | iPoker | ❓ | Lottomatica group |
@@ -372,7 +375,9 @@ France, Spain — on iPoker since 2025.
 | Cash | Pot-Limit Omaha | ✅ | ✅ |
 | Cash | Hold'em | ❓ | ❓ |
 | SNG | Twister | ❓ | ❓ |
-| MTT | Deepstack | ❓ | ❓ |
+| MTT | Deepstack / other formats not confirmed in fpdb | ❓ | ❓ |
+
+PMU PLAY writes iPoker XML hand histories. The Twister and multi-table tournament formats have not been confirmed in fpdb; the table entries remain unverified. ¹²
 
 PLO cash was verified on 6 November 2026 (operating system not recorded).
 
@@ -384,8 +389,8 @@ France — current client, in-house since December 2024.
 |---|---|:---:|:---:|
 | Cash | Pot-Limit Omaha | ✅ | 🚫 |
 | Cash | Hold'em | ❓ | 🚫 |
-| SNG | Sit & Go | ❓ | 🚫 |
-| MTT | Classic | ❓ | 🚫 |
+| SNG | Sit & Go / Spin & Rush | ❓ | 🚫 |
+| MTT | Classic, KO, re-entry ¹¹ | ❓ | 🚫 |
 
 PLO cash import was verified on 6 November 2026 (operating system not
 recorded). The room forbids live statistics, so the HUD was not tried.
@@ -439,6 +444,26 @@ HUD stays forbidden.
 converter reads its hand histories — PLO cash was verified on 6 November 2026
 — and still reads files from Unibet's former client. The room's rules forbid
 software that compiles and analyses opponents' data, so the HUD is 🚫.
+
+⁸ **PokerStars on FanDuel** is branded PokerStars but uses Playtech's iPoker network and XML histories. PT4 tells users to configure it as an iPoker skin; it is distinct from classic PokerStars text hand histories. Its Spin & Go tournaments are lottery-format SNGs. [Playtech](https://www.playtech.com/playtech-expands-north-american-footprint-integrating-ipoker-into-new-fanduel-poker-product/) · [PokerTracker](https://www.pokertracker.com/forums/viewtopic.php?f=58&p=381860&t=105738) · [Pokerfuse](https://pokerfuse.com/latest-news/2026/4/pokerstars-on-fanduel-rake-and-fees-breakdown/)
+
+⁹ **PokerStars on Betfair** followed two UK transitions: Betfair Poker left iPoker and launched on PokerStars software on 13 August 2026; PokerStars UK players moved to the co-branded platform on 7 October. The current room belongs under PokerStars, not among today's iPoker skins. [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/)
+
+¹⁰ **BetRivers Poker** is the US continuation of Run It Once Poker after its acquisition by Rush Street Interactive. Its shared network covers Michigan, Pennsylvania, Delaware and West Virginia; Splash the Pot is a cash-game feature. [Poker Industry PRO](https://pokerindustrypro.com/news/article/222899-betrivers-poker-launches-splash-pot-across-us) · [Card Player](https://www.cardplayer.com/wp-content/uploads/2025/08/38_15_web.pdf)
+
+¹¹ **Betclic** current-client formats include Spin & Rush, KO events and re-entry. Those format names describe the room; fpdb compatibility remains as shown in the table. [Betclic terms](https://dam.begmedia.com/account/terms-and-conditions/BetclicFr/Fr/PDF/8.4.pdf) · [Betclic Spin & Rush](https://www.betclic.fr/poker/scp-spin-and-rush)
+
+¹² **PMU PLAY** hand histories use the iPoker XML format; tournament formats beyond the existing cash verification have not been confirmed in fpdb. [PMU](https://presse.pmu.fr/pmu-lance-pmu-play-et-reinvente-son-experience-de-jeu-digitale/?lang=fr) · [PokerTracker](https://www.pokertracker.com/forums/viewtopic.php?f=58&p=381860&t=105738)
+
+¹³ **CoinPoker** documents Splash and Mega Splash, the per-hand Splash Fee, Run It Twice / Run It Twice+1 in cash games, and its Fast & Furious 7-2 bounty format. The fpdb converter remains disabled. [Splash Pots](https://coinpoker.com/help/splash/) · [Run It Twice](https://coinpoker.com/help/what-is-run-it-twice/) · [7-2 format](https://www.pokerstrategy.com/news/pokerstrategy/Fast-Furious-7-2-Action-Poker%C3%A2s-Worst-Hand-Just-Got-Big-Rewards_138406/)
+
+¹⁴ **GGPoker** formats include Flip & Go, All-In or Fold, Rush & Cash and bomb pots. [GGPoker tournaments](https://ggpoker.com/tournaments/) · [GGPoker formats](https://ggpoker.com/blog/games-features-guide/)
+
+¹⁵ **WPN** format notes: CAP cash, bomb-pot games, and Sun Run multi-entry/re-entry tournaments. [DriveHUD forum](https://drivehud.com/forums/topic/drivehud-cant-read-allin-in-cap-tables-wpn/) · [PokerTracker forum](https://www.pokertracker.com/forums/viewtopic.php?f=58&p=381860&t=105738)
+
+¹⁶ **Chico** operators such as BetOnline list Boost fast-fold, Windfall multiplier SNGs, Short Deck and bomb-pot tournaments. These describe room formats only; the import cells above remain unchanged. [BetOnline](https://www.betonline.net/poker/poker-lobby/) · [PokerTracker](https://www.pokertracker.com/forums/viewtopic.php?f=58&p=381860&t=105738)
+
+¹⁷ **PokerStars.it** tournament awards can include tickets or entries to other tournaments, as shown in the event lobby and the operator's ticket guidance. [PokerStars.it](https://www.pokerstars.it/poker/gratis)
 
 ³ **GGPoker** tightened its policy in October 2026, after a security incident:
 PokerTracker 4, Holdem Manager 3, Jurojin and any other third-party poker

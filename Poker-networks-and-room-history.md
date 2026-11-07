@@ -5,7 +5,7 @@ page answers that, for rooms that still exist and for rooms that closed years
 ago. For whether fpdb reads a room **today**, see
 [[Compatibility online Rooms|Compatibility-online-Rooms]].
 
-**Last reviewed on 6 November 2026.**
+**Last reviewed on 7 November 2026.**
 
 ---
 
@@ -180,6 +180,8 @@ once a site is gone.
 | Room | Networks over time | Market | Clients | Status |
 |---|---|---|---|---|
 | PokerStars | PokerStars | worldwide | D/M | active |
+| PokerStars on Betfair | iPoker (Betfair Poker, until 13 August 2026) → PokerStars (from 13 August); PokerStars UK migration completed 7 October 2026 | UK | D/M | active |
+| BetRivers Poker | Run It Once Poker → BetRivers US network | United States (MI, PA, DE, WV) | D/M | active |
 | partypoker | partypoker | worldwide | D/M | active; .fr and .es moved to iPoker in September 2025 |
 | 888poker / Pacific Poker | 888 | worldwide | D/M | active |
 | Winamax | Winamax | FR/ES/PT | D/M | active |
@@ -208,6 +210,8 @@ once a site is gone.
 | CoinPoker | own | crypto | D/M | active |
 | SWC Poker | own | crypto | D | active |
 | IDNPoker skins | IDNPoker | Asia | D/M | active |
+
+**2026 US and UK changes.** PokerStars on FanDuel uses Playtech's iPoker technology and iPoker XML hand histories despite its PokerStars branding. In the UK, the old Betfair Poker product left iPoker on 13 August 2026 for PokerStars software; PokerStars UK player accounts moved to PokerStars on Betfair on 7 October. BetRivers Poker continues the Run It Once product in four regulated states (Michigan, Pennsylvania, Delaware and West Virginia). [Playtech](https://www.playtech.com/playtech-expands-north-american-footprint-integrating-ipoker-into-new-fanduel-poker-product/) · [PokerStars Blog](https://www.pokerstars.com/poker/learn/news/pokerstars-uk-joins-betfair/) · [PokerStars Help](https://www.pokerstars.uk/help/articles/upgr-ps-betfair-uk/) · [BetRivers / Splash the Pot](https://pokerindustrypro.com/news/article/222899-betrivers-poker-launches-splash-pot-across-us)
 
 ### Rooms that closed
 
