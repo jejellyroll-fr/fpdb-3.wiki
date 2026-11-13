@@ -6,7 +6,7 @@ still can be — the XML reference is
 is the right tool for a bulk change — but the dialogs are where the day-to-day
 work happens.
 
-![HUD profile configuration, design canvas and preview in the dark theme](Images/hud-preferences.png)
+![HUD Preferences: panels and Available Stats, the Design canvas over the HUD preview, and the inspector](Images/hud-preferences.png)
 
 Four entries under *Configure* do four different jobs, and the names are close
 enough to be confusing:
@@ -24,12 +24,13 @@ The main dialog, in three tabs.
 
 ### 📊 Statistics
 
-The design canvas. A HUD profile is a grid of stat cells, and this is where you
-lay it out.
+Where a HUD profile is laid out. The tab has three panes, as in a design tool:
+what can go on the HUD on the left, the panel being edited in the middle, and
+the properties of what is selected on the right.
 
 **Profiles** are selected at the top with **Active Profile:**, and managed with
-**➕ New Profile**, **📋 Duplicate**, **🗑️ Delete**. A profile is a complete HUD
-— its stats, its layout, its colours, its popups.
+**➕ New Profile**, **📋 Duplicate**, **✏️ Rename**, **🗑️ Delete**. A profile is a
+complete HUD — its stats, its layout, its colours, its popups.
 
 Two profile-wide switches sit beside them:
 
@@ -37,42 +38,98 @@ Two profile-wide switches sit beside them:
 - **Show hero HUD** — whether your own block is drawn. Per profile, so you can
   have it on while reviewing and off while playing.
 
-**Panels** are the blocks that make up a multiblock HUD; **New** and **Delete**
-manage them. **Items** are what sits inside the selected panel, and there are
-four kinds:
+#### Left: panels and Available Stats
+
+**Panels** are the blocks that make up a multi-panel HUD; **New** and **Delete**
+manage them, and picking one shows it on the canvas. A simple profile has a
+single entry, *(single grid)*.
+
+**Available Stats** is every statistic fpdb can draw, grouped by street and
+searchable. Drag one onto an empty cell of the canvas to put it there, or
+double-click it to drop it in the first free cell.
+
+#### Centre: the Design canvas and the HUD Preview
+
+The canvas shows the selected panel cell by cell. Everything is edited on it:
+
+| To… | Do this |
+|---|---|
+| Move an item | Drag it to an empty cell, or **Alt+arrow** |
+| Swap two items | Drop one on the other |
+| Add a row below the panel | Drop an item on the dashed row under the last one |
+| Insert or delete a row or column | Right-click a cell (only an empty row or column can be deleted) |
+| Select | Click, or the arrow keys |
+| Edit | Double-click, or **Enter** |
+| Remove | **Delete**, or **Remove** |
+
+**Add** opens a menu of the four kinds of item:
 
 | Item | What it is |
 |---|---|
-| **Stat** | A statistic |
-| **Text** | A label — a column or row header, or a caption. Not a stat. |
-| **Horz Line** | A horizontal separator (PokerTracker 4 calls it the same thing) |
-| **Block** | A whole new panel |
+| **Statistic…** | A statistic, placed in the first free cell |
+| **Text label…** | A column or row header, or a caption. Not a stat. |
+| **Separator line** | A horizontal line across the panel (PokerTracker 4's *Horz Line*) |
+| **Panel…** | A whole new panel |
 
-Add them with **Add Stat**, **Add Label**, **Add Line**, **Add Block**; edit the
-selected one with **Edit** or **Block Props**; remove with **Remove**.
+**+ Row** and **+ Column** grow the panel. **Undo** and **Redo** (Ctrl+Z,
+Ctrl+Shift+Z) walk back and forth through every change to the profile.
 
-**Item Properties** sets what the selected cell does: which stat, its prefix and
-suffix, its tooltip, which popup it opens on click, and its background colour.
+**HUD Preview** sits under the canvas and shows the whole HUD as the table will
+draw it, with sample values. The splitter between them gives one or the other
+more room.
 
-**Color Ranges** is the one that makes a HUD readable at a glance. Each stat gets
-a low threshold, a high threshold, and three colours — below, between, above. A
-VPIP under 20 in blue and over 30 in red means you stop reading the number and
-start reading the colour.
+#### Right: the inspector
 
-**HUD Preview** shows the result as you build it, without a table.
+- **Item Properties** — what the selected cell shows: which stat, the popup it
+  opens on click, its span and alignment, its text and background colours.
+  The stat and the popup are picked from lists, so a typo cannot slip in.
+- **Color Ranges** — the one that makes a HUD readable at a glance. Each stat
+  gets a low threshold, a high threshold, and three colours — below, between,
+  above. A VPIP under 20 in blue and over 30 in red means you stop reading the
+  number and start reading the colour.
+- **Group Properties** — for a profile made of panels: the selected panel's
+  name, the position it is shown for, its title, border and background
+  colours, its opacity, its text colour and the minimum width of its cells.
+- **Presentation** — folded by default, its header says how the profile is
+  drawn: standard or rich text, the font size, and the gaps between columns
+  and between rows.
 
 ### 💬 Popup Windows
 
-The panels that open when you click a stat block.
+![A popup's stats on the canvas, its preview under them, and the item and popup properties](Images/hud-preferences-popups.png)
 
-**Select Popup:** picks one, **➕ New Popup** creates one. Inside it, **➕ Add**,
-**📝 Edit**, **➖ Remove** and **↑ Up** / **↓ Down** manage the list of statistics
-it shows and their order.
+The panels that open when you click a stat block. The tab has the same three
+panes as Statistics.
 
-Each popup has a **Class:** (its behaviour), a **Theme:** and an **Icons:**
-provider (its appearance). **Popup Preview** renders it live, and **🔍 Real Size**
+**Select Popup:** picks one; **➕ New Popup**, **📋 Duplicate** and **🗑️ Delete**
+manage them.
+
+A popup's stats are a list on the canvas, and their order is the order the popup
+shows them in:
+
+- drag a stat onto another and it takes that place, the ones below moving down;
+- **Alt+Up** / **Alt+Down** moves the selected stat;
+- drag a stat from **Available Stats** to where it should go, or double-click it
+  to add it at the end;
+- **Delete** or **➖ Remove** takes one out; double-click, **Enter** or
+  **📝 Edit** edits it.
+
+**Item Properties** sets the selected stat's submenu and section. **Popup
+Information** gives the popup's **Class:** (its behaviour), **Theme:** and
+**Icons:** (its appearance).
+
+A popup imported from PokerTracker 4 is a grid rather than a list — see
+[[HUD — importing a PokerTracker 4 layout|HUD-importing-a-PokerTracker-4-layout]]
+— and is edited the same way: drag its cells around, drop a stat from Available
+Stats in a free cell, delete a cell. A stat added this way shows the player's
+value in the HUD; the cells that came from PokerTracker 4 keep their own text.
+
+**Popup Preview**, under the canvas, renders the popup live, and **🔍 Real Size**
 opens it at 100% in a separate window, which is the only honest way to judge
 whether it will fit next to a table.
+
+Nothing is written until **Save Changes**, imported popups included; **Cancel**
+leaves your configuration as it was.
 
 ### ⚙️ General Settings
 
@@ -141,5 +198,6 @@ room you have configured for import only.
 ship with it — Dracula, Emerald Green, Gruvbox Dark, Nordic Frost, One Dark,
 Tokyo Night — and there is a theme creator for making your own.
 
-HUD colours are set per profile in **Color Ranges** and **Item Properties**;
+HUD colours are set per profile in **Color Ranges**, **Item Properties** and
+**Group Properties**;
 popup appearance in the **Theme:** and **Icons:** of each popup.

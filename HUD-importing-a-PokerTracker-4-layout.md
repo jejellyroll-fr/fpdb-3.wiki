@@ -28,6 +28,11 @@ What comes across:
   fpdb stat set.
 - **Range-chart popups** — push/fold Nash grids — decoded into 13×13 grids of
   hand and fill colour, and rendered by fpdb's own range-chart widget.
+- **Other popups** — info popups, equity ranges, notes — kept as grids of text
+  and stat cells with their colours. They open in the *Popup Windows* tab like
+  any other popup, where cells can be moved, deleted, and given fpdb stats whose
+  values the HUD then shows. PokerTracker 4's own stat cells keep their text:
+  their formulas are PT4's, not fpdb's.
 
 What does not, and what fpdb does about it:
 
