@@ -27,6 +27,7 @@ FPDB project through the Python 3 continuation.
 | Know whether your room is supported | [[Compatibility online Rooms\|Compatibility-online-Rooms]] |
 | Get the HUD onto your tables | [[HUD — installation and first run\|HUD-installation-and-first-run]] |
 | Move off SQLite to PostgreSQL or MySQL | [[Databases]] |
+| Understand a failed or partial hand-history parse | [[Parser Debugger\|Parser-Debugger]] |
 | Fix a HUD that will not show up | [[HUD — troubleshooting\|HUD-troubleshooting]] |
 
 ## What it does

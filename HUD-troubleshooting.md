@@ -7,6 +7,10 @@ often they are the answer.
 
 ## 1. Is anything being imported?
 
+If Bulk Import reports a failed, partial or skipped hand, open its file in the
+[[Parser Debugger|Parser-Debugger]]. The debugger shows which parser ran, the
+first step that failed, and what each step added to the hand.
+
 Open *Import → HUD and Auto Import* and watch the **Log** panel while a hand
 finishes at the table. If no hand appears there, the problem is import, not the
 HUD, and nothing else on this page will help.

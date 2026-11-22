@@ -12,6 +12,7 @@
 
 - [[Compatibility online Rooms|Compatibility-online-Rooms]]
 - [[Poker networks and room history|Poker-networks-and-room-history]]
+- [[Parser Debugger|Parser-Debugger]]
 
 ### HUD
 
