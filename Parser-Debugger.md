@@ -4,19 +4,40 @@ The Parser Debugger helps answer three questions: **which parser did fpdb pick, 
 
 The debugger runs the parser in memory. It does not write hands to the database or change the site configuration. A file can still be inspected when its site is disabled for normal importing.
 
-## The seven functional phases
+## The seven phases of analysis
 
 | Phase | What it does | Where to look |
 |---|---|---|
-| **1. Run a diagnostic parse** | The GUI and command-line tool use the same diagnostic engine. It reads the file, runs the room parser, and captures diagnostics without importing the hand. | Top bar and **Summary** |
-| **2. Detect the room and parser** | fpdb identifies the site and format, then chooses the converter/parser. It records the matching header pattern, ambiguous matches, and close candidates when nothing matches. | **Detection** |
-| **3. Trace the parser steps** | The debugger follows methods such as `determineGameType`, `readPlayerStacks`, `readBlinds` and `readAction`, and records regex matches and changes to the hand. | **Steps** and **Lines** |
-| **4. Inspect the extracted hand** | It shows the data the parser put into fpdb: game type, players, cards, actions, pots and collected amounts. Optional derived database fields can be enabled before parsing. | **Hand** and **JSON** |
-| **5. Check the generic parser contract** | Each parser is checked against the shared requirements for a valid fpdb hand, followed by whole-hand checks such as chip conservation, duplicate cards, betting order and winners. | **Contract** and **Summary** |
-| **6. Compare with a known result** | When regression sidecars exist, the debugger compares the parsed hand with their expected hand, player and game-type values. | **Expected** |
-| **7. Report or preserve the case** | You can copy an anonymized bug report, compare saved reports, or save the selected hand as an anonymized fixture. | Bottom buttons and **Changes** |
+| **1. Open and split the input** | fpdb reads the selected hand-history file and separates it into hands. This diagnostic run is in memory; it does not import hands into the database. | Source pane and hand selector |
+| **2. Detect the room** | fpdb matches the file header to a room converter and identifies the parser class. A recognised header identifies a candidate; it does not guarantee that later parsing will succeed. | **Detection** |
+| **3. Run the actual parse** | The selected parser builds the hand: game type, hand/table IDs, players and stacks, streets, blinds, cards, actions, pots and results. | **Steps**, **Hand**, **Log**, **JSON** |
+| **4. Trace source-line coverage** | When **Trace lines** is enabled, the debugger replays the hand with instrumented regexes to associate source lines with matches. This is a coverage aid, separate from the actual parse. | **Lines** and orange source highlights |
+| **5. Check the generic contract** | fpdb checks required parser outputs and whole-hand invariants such as valid seats, chip conservation, duplicate cards, betting order and winners. | **Contract** and **Summary** |
+| **6. Compare with a regression baseline** | If matching sidecar files exist beside the input, the parsed result is compared with their saved hand, player and game-type values. | **Expected** |
+| **7. Consolidate a confirmed fix** | Preserve a minimal anonymized hand history and its trusted expected sidecars, then keep them together as a regression fixture so later parser changes can be checked. | Fixture files and regression CI |
 
-The phases are related but answer different questions. **Contract** asks whether the hand is structurally valid. **Expected** asks whether its values match a saved reference for that particular fixture. A hand can pass the contract and still have a wrong stack or pot value.
+The phases answer different questions. **Contract** asks whether the hand is structurally acceptable in general. **Expected** asks whether its values still match a saved baseline for this exact fixture. A hand can pass the contract and still differ from the known-good stack or pot in its sidecars. Conversely, an `Expected` mismatch can be caused by an outdated or incorrect baseline, so inspect the values before changing a parser or blessing a new baseline.
+
+```mermaid
+flowchart LR
+    A[Hand-history file] --> B[Detect room and parser]
+    B --> C[Parse hand in memory]
+    C --> D[Extracted hand]
+    C --> E[Steps and captured logs]
+    A -. optional coverage replay .-> F[Lines and regex matches]
+    D --> G[Generic contract checks]
+    D --> H{Sidecars beside file?}
+    H -- yes --> I[Compare with saved baseline]
+    H -- no --> J[No exact baseline]
+    E --> K[Debugger report]
+    F --> K
+    G --> K
+    I --> K
+    J --> K
+    K --> L[Confirm bug and fix parser]
+    L --> M[Anonymized fixture plus trusted sidecars]
+    M --> N[Regression suite and CI]
+```
 
 ## Reading the Detection tab
 
@@ -52,6 +73,12 @@ Green **read** rows show lines associated with a traced regex. Orange **unread**
 
 Expand the relevant sections in **Hand** to see whether a player, action, card, or pot value made it into the parsed result. Compare this data with the raw hand and the **Contract** tab. If the field is present here but its input line is orange, the parser extracted it and the line trace did not account for it.
 
+### 5. Steps: find the first point where parsing stopped
+
+![Parser steps showing the first raised method and later steps not reached](Images/parser-debugger-steps.png)
+
+Start at the first `raised` row. Later `not reached` rows are usually consequences of that earlier failure, not separate parser bugs. For example, if `determineGameType` raises an unsupported-game error, player, blind and action readers cannot run. If every step returns but Contract reports missing actions, the problem is completeness rather than a thrown exception.
+
 ## What each tab means
 
 | Tab | Meaning |
@@ -62,12 +89,46 @@ Expand the relevant sections in **Hand** to see whether a player, action, card, 
 | **Contract** | Expected versus found values for each parser step, then checks across the whole hand. `pass` is green, `warning` is orange, and `fail` is red. |
 | **Hand** | The extracted fields, including the pot. Rake is under `pot → rake`; uncalled bet refunds are under `pot → uncalled_returns`. Rake may be read from the history or derived during pot calculation. Tournament hands have per-hand rake set to zero; the tournament fee is a separate value. |
 | **Lines** | How each input line was classified. `read` means a traced regex matched it; `marker` is a section heading; `blank` is empty; `unread` means the trace recorded no regex match; `not reached` means parsing stopped before it. This is trace coverage, not definitive proof that a line's data was omitted. |
-| **Expected** | Comparison with `.hands`, `.hp` and `.gt` regression sidecars. “No sidecar” means there is no saved reference for this file, not that parsing failed. |
+| **Expected** | Comparison with `.hands`, `.hp` and `.gt` regression sidecars. “No sidecar” means there is no saved reference for this file, not that parsing failed. When sidecars exist, this debugger currently compares them with the first hand in the file. |
 | **Log** | Python log records for the selected hand. Use the **Hand** selector to inspect another hand in the file. Parser-contract findings are also shown in **Summary** and **Contract**; unread-line diagnostics appear in **Summary**, even when there are no Python log records. |
 | **JSON** | The complete structured report, including detection, parser class and extracted hand data. |
 | **Changes** | Differences between two saved debugger reports for the same input. It is not a comparison with the expected sidecar. |
 
 The legend applies across the result tables: **green** is successful or read, **orange** is a warning, missing value, not reached step, or line without a recorded trace match, and **red** is an error. Color communicates status; it does not certify that a successfully parsed numeric value is correct.
+
+## Fixtures and expected sidecars
+
+A **fixture** is a small, reproducible input kept with the regression tests. For a hand-history parse, the raw text file is the input; optional sidecars beside it are the saved expected output. Their names append the suffix to the complete input filename:
+
+```text
+example.txt             # anonymized hand history given to the parser
+example.txt.hands       # expected hand-level fields
+example.txt.hp          # expected per-player fields (HandsPlayers)
+example.txt.gt          # expected game type row
+```
+
+| Sidecar | What it checks | Typical use |
+|---|---|---|
+| **`.hands`** | Hand-level values produced for the parsed hand, such as hand ID, pot totals, board, rake and other `Hands` fields. | Catch a change to the hand result or pot calculation. |
+| **`.hp`** | Expected values grouped by player, corresponding to `HandsPlayers` fields such as seat, starting stack, cards and derived player statistics. Only fields recorded in this baseline are compared. | Catch a change to a player's parsed or derived data. |
+| **`.gt`** | The expected game-type row: room/game family, limit, category, currency and stakes fields. | Catch incorrect room/game classification or stakes. |
+
+These are **comparison baselines**, not parser instructions and not a second input format. The debugger reads them only when they exist; it does not create or update them. The **Save anonymized fixture…** button saves the selected raw hand history as a `.txt` file only. A maintainer must separately establish and review the expected `.hands`, `.hp` and/or `.gt` values before adding them as a regression baseline.
+
+The baseline must describe a known-correct result, not merely the current output. Usually it is carried forward from a trusted existing regression case or reviewed against an independently verified import. A fixture without sidecars is still useful: it reproduces a parser failure, but it cannot say whether every extracted value exactly matches a known answer.
+
+The sidecar comparison is intentionally for the **first hand in the file**. Keep a regression fixture to one hand when possible; otherwise, later hands in a multi-hand file are parsed and checked by the generic contract, but they are not compared with those sidecars in this debugger.
+
+### A safe consolidation workflow
+
+1. **Reproduce:** save or identify the smallest hand history that still shows the issue. Keep the original input unchanged while diagnosing it.
+2. **Anonymize:** use **Save anonymized fixture…**, review the name list, and inspect the saved text for IDs or names the automatic list missed.
+3. **Diagnose:** use **Detection → Steps → Contract → Hand → Lines** to locate whether the issue is detection, a stopped parse, a missing field, a wrong value, or only incomplete line tracing.
+4. **Fix and reparse:** confirm the extracted `Hand` is correct and the relevant contract checks pass. If the file has an existing expected baseline, investigate every `Expected` difference.
+5. **Consolidate the regression:** add the anonymized `.txt` and only the sidecars whose expected values have been independently verified. Do not generate a new baseline from an unreviewed buggy parse; that would preserve the bug as the new expected result.
+6. **Run the regression suite/CI:** verify the fixture stays green alongside the existing parser cases. This catches a fix that breaks another room or format.
+
+No sidecar means **“there is no exact saved baseline to compare”**, not **“the parse failed.”** Use **Contract** for general validity and add sidecars when you need exact regression protection for a confirmed case.
 
 ## The contract in practical terms
 
